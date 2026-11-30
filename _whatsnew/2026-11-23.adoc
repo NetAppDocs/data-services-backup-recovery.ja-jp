@@ -31,7 +31,7 @@ Kubernetesワークロードの保護の詳細については、 https://docs.ne
 ** *ソースボリュームを選択する際の詳細情報*：ボリュームリストに、ボリュームタイプ、ボリュームスタイル、SnapLockタイプ、既存の保護、および保護の健常性が表示されるようになりました。「既存の保護」列は幅が広くなっているので、すべての保護インジケーター（スナップショット、レプリケーション、バックアップ）を確認できます。
 
 
-* *Azure 中国リージョンでホストされているボリュームの保護のサポート*：Azure 中国（21Vianet）の Azure Blob ストレージに ONTAP ボリュームをバックアップできるようになりました。このサポートは、Cloud Volumes ONTAP とオンプレミス ONTAP システムの両方に適用されます。商用 Azure および Azure Government リージョンに変更はありません。
+* *Azure China North 3リージョンでホストされているボリュームの保護のサポート*：Azure China North 3リージョン（21Vianet）のAzure BlobストレージにONTAPボリュームをバックアップできるようになりました。このサポートは、Cloud Volumes ONTAPシステムとオンプレミスONTAPシステムの両方に適用されます。商用AzureおよびAzure Governmentリージョンに変更はありません。
 
 
 ONTAP ボリュームワークロードの保護の詳細については、 https://docs.netapp.com/us-en/data-services-backup-recovery/prev-ontap-protect-overview.html["NetApp Backup and Recoveryを使用したONTAPボリューム保護について説明します"^]を参照してください。

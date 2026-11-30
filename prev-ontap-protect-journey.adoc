@@ -281,7 +281,7 @@ https://docs.netapp.com/us-en/console-setup-admin/concept-modes.html["NetApp Con
 * link:prev-ontap-backup-onprem-ontaps3.html["オンプレミスのONTAPをONTAP S3 にバックアップする"]
 
 
-Azure China（21Vianet）の Azure Blob ストレージにバックアップするには、Azure 中国リージョンに標準モードで Console エージェントを展開します。詳細については、上記に記載されているAzureバックアップ手順を参照してください。
+Azure China (21Vianet) の Azure Blob ストレージにバックアップするには、Console エージェントを中国北部 3 リージョンに標準モードでデプロイします。詳細については、上記に記載されている Azure バックアップ手順を参照してください。
 
 
 

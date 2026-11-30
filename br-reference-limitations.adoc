@@ -23,7 +23,7 @@ AWSでコンソールエージェントを作成する方法の詳細につい�
 +
 詳細については、ブログ投稿をご覧ください。 https://community.netapp.com/t5/Tech-ONTAP-Blogs/BlueXP-Backup-and-Recovery-Feature-Blog-May-23-Updates/ba-p/444052["NetApp Backup and Recovery機能ブログ 2023 年 5 月"^] 。
 
-* NetApp Backup and Recoveryは、ConsoleエージェントがAzure Chinaリージョンに導入されている場合にのみ、Cloud Volumes ONTAPおよびオンプレミスONTAPシステムをMicrosoft Azure China（21Vianet）リージョンのAzure Blobストレージにバックアップできます。商用Azureリージョン、Azure Government、またはオンプレミスにあるConsoleエージェントは、Azure Chinaにバックアップできません。また、Consoleエージェントは制限モードではなく、標準モードで実行する必要があります。
+* NetApp Backup and Recoveryは、ConsoleエージェントがChina North 3リージョンに導入されている場合にのみ、Cloud Volumes ONTAPおよびオンプレミスのONTAPシステムをMicrosoft Azure China（21Vianet）North 3リージョンのAzure Blobストレージにバックアップできます。その他のAzure Chinaリージョンはサポートされていません。商用Azureリージョン、Azure Government、またはオンプレミスにあるConsoleエージェントは、Azure Chinaにバックアップできません。また、Consoleエージェントは制限モードではなく、標準モードで実行する必要があります。
 +
 Azureでコンソールエージェントを作成する方法の詳細については、以下を参照してください。 https://docs.netapp.com/us-en/console-setup-admin/task-install-connector-azure-bluexp.html["Azure にコンソール エージェントをインストールする"^] 。
 

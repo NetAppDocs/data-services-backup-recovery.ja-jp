@@ -36,7 +36,7 @@ image:diagram_cloud_backup_cvo_azure.png["NetApp Backup and Recovery が、ソ�
 サポートされているAzureリージョン:: NetApp Backup and Recoveryは、すべてのAzure商用リージョンおよびAzure Governmentリージョンでサポートされています。
 +
 --
-ConsoleエージェントがAzure Chinaリージョン（中国東部、中国東部 2、中国東部 3、中国北部、中国北部 2、または中国北部 3）に導入されている場合、NetApp Backup and RecoveryはAzure China（21Vianet）リージョンでもサポートされます。Consoleエージェントは、そのリージョンに基づいて、Azure Chinaの管理、サインイン、およびBlobストレージのエンドポイントを自動的に使用します。別のAzureクラウドにあるConsoleエージェントは、Azure Chinaにバックアップできません。Azure ChinaでのConsoleエージェントの要件の詳細については、<<コンソールエージェントを準備する>>を参照してください。
+ConsoleエージェントがChina North 3リージョンに導入されている場合、Azure China (21Vianet) North 3リージョンでもNetApp Backup and Recoveryがサポートされます。その他のAzure Chinaリージョンはサポートされていません。Consoleエージェントは、そのリージョンに基づいて、Azure Chinaの管理、サインイン、およびBlobストレージのエンドポイントを自動的に使用します。別のAzureクラウドにあるConsoleエージェントは、Azure Chinaにバックアップできません。Azure ChinaでのConsoleエージェントの要件の詳細については、<<コンソールエージェントを準備する>>を参照してください。
 
 デフォルトでは、 NetApp Backup and Recovery はコストの最適化のためにローカル冗長性 (LRS) を使用して BLOB コンテナーをプロビジョニングします。異なるゾーン間でデータが確実に複製されるようにしたい場合は、NetApp Backup and Recovery をアクティブ化した後、この設定をゾーン冗長 (ZRS) に変更できます。  Microsoftの指示を参照してください https://learn.microsoft.com/en-us/azure/storage/common/redundancy-migration?tabs=portal["ストレージアカウントの複製方法を変更する"^]。
 
@@ -81,7 +81,7 @@ NOTE: 同じCloud Volumes ONTAPシステム内の異なるオブジェクトス�
 
 コンソール エージェントは、完全なインターネット アクセスまたは制限されたインターネット アクセス (「標準」または「制限」モード) を備えた Azure リージョンにインストールできます。 https://docs.netapp.com/us-en/console-setup-admin/concept-modes.html["詳細については、 NetApp Consoleの展開モードを参照してください。"^] 。
 
-Azure Chinaにバックアップするには、標準モードでAzure ChinaリージョンにConsoleエージェントを導入します（制限モードはサポートされていません）。Consoleエージェントが必要とする他のエンドポイントに加えて、Consoleエージェントから `*.chinacloudapi.cn`（ `login.chinacloudapi.cn`および `management.chinacloudapi.cn`を含む）へのアウトバウンドHTTPS（ポート443）を許可します。
+Azure China にバックアップするには、中国北部3リージョンに標準モードで Console エージェントを導入してください（制限モードはサポートされていません）。Console エージェントが必要とする他のエンドポイントに加えて、Console エージェントから `*.chinacloudapi.cn`（ `login.chinacloudapi.cn`および `management.chinacloudapi.cn`を含む）へのアウトバウンドHTTPS（ポート443）を許可してください。
 
 * https://docs.netapp.com/us-en/console-setup-admin/concept-connectors.html["コンソールエージェントについて学ぶ"^]
 * https://docs.netapp.com/us-en/console-setup-admin/task-quick-start-connector-azure.html["Azure にコンソール エージェントを標準モード (完全なインターネット アクセス) でデプロイする"^]

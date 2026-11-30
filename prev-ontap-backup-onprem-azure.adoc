@@ -59,7 +59,7 @@ Azure VNet またはオンプレミスにコンソール エージェントが�
 
 そうでない場合は、いずれかの場所にコンソール エージェントを作成し、 ONTAPデータを Azure Blob ストレージにバックアップする必要があります。別のクラウド プロバイダーにデプロイされたコンソール エージェントは使用できません。
 
-Azure China （21Vianet） の Azure Blob ストレージにバックアップするには、Azure China リージョンに標準モードで Console エージェントを展開する必要があります。オンプレミス、商用の Azure リージョン、または Azure Government にインストールした Console エージェントは、Azure China にバックアップできません。
+Azure China（21Vianet）の Azure Blob ストレージにバックアップするには、China North 3 リージョンに標準モードで Console エージェントを導入する必要があります。オンプレミス、商用の Azure リージョン、または Azure Government にインストールした Console エージェントは、Azure China にバックアップできません。
 
 * https://docs.netapp.com/us-en/console-setup-admin/concept-connectors.html["コンソールエージェントについて学ぶ"^]
 * https://docs.netapp.com/us-en/console-setup-admin/task-quick-start-connector-azure.html["Azureにコンソールエージェントをインストールする"^]
@@ -186,7 +186,7 @@ Azure とコンソールの両方のライセンス要件を確認する必要�
 
 すべてのAzure商用リージョンおよびAzure Governmentリージョンで、オンプレミスシステムからAzure Blobへのバックアップを作成できます。サービスを設定する際に、バックアップを保存するリージョンを指定します。
 
-ConsoleエージェントがAzure Chinaリージョンにデプロイされている場合、Azure China（21Vianet）リージョン（中国東部、中国東部 2、中国東部 3、中国北部、中国北部 2、中国北部 3）のAzure Blobにバックアップを作成することもできます。Consoleエージェントはリージョンに基づいてAzure Chinaエンドポイントを自動的に使用し、バックアップ ストレージアカウントはConsoleエージェントのリージョンに作成されます。
+ConsoleエージェントがChina North 3リージョンに導入されている場合、Azure China (21Vianet) North 3リージョンのAzure Blobにバックアップを作成することもできます。その他のAzure Chinaリージョンはサポートされていません。Consoleエージェントはリージョンに基づいてAzure Chinaエンドポイントを自動的に使用し、バックアップ ストレージアカウントはConsoleエージェントのリージョンに作成されます。
 
 
 
