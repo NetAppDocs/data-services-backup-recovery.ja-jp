@@ -2,7 +2,7 @@
 sidebar: sidebar 
 permalink: br-start-sources-destinations.html 
 keywords: supported systems, supported regions, backup destinations, restore destinations, backup sources, secondary system, object storage, Amazon S3, Azure Blob, Google Cloud Storage, StorageGRID, ONTAP S3, Amazon FSx for NetApp ONTAP, Google Cloud NetApp Volumes Flex 
-summary: NetApp Backup and Recoveryは、さまざまなソースシステム、セカンダリ システム、およびオブジェクトストレージの保存先にわたるデータのバックアップと復元をサポートします。 
+summary: NetApp Backup and Recoveryでのバックアップおよびリストア操作でサポートされているソースシステム、セカンダリシステム、オブジェクトストレージの保存先、およびリストア先を確認します。 
 ---
 = NetApp Backup and Recoveryでサポートされているバックアップおよびリストア先
 :hardbreaks:
@@ -96,6 +96,16 @@ NOTE: Wasabiは、現時点で唯一の認定されたS3互換オブジェクト
 
 NOTE: 「オンプレミス ONTAPシステム」とは、FAS、AFF、およびONTAP Selectシステムを指します。
 
+[NOTE]
+====
+NetApp Consoleのローカル展開でサポートされるソース、セカンダリ、および宛先オブジェクトストレージに関する注意事項：
+
+* NetApp Consoleのローカル展開では、ソースおよびセカンダリシステムとしてオンプレミスのONTAPシステムのみがサポートされます。Cloud Volumes ONTAP、Amazon FSx for NetApp ONTAP、およびGoogle Cloud NetApp Volumesシステムはサポートされていません。
+* Google Cloud Storageはバックアップ先としてサポートされていません。Amazon S3、Azure Blob、StorageGRID、ONTAP S3、およびS3互換ストレージがサポートされています。
+* S3互換ストレージは、ONTAPボリュームとKubernetesワークロードでのみサポートされます。
+
+
+====
 
 
 [[supported-restore-destinations]]
@@ -162,7 +172,7 @@ NOTE: Wasabiは、現時点で唯一の認定されたS3互換オブジェクト
 | オンプレミスのONTAPシステム 
 
 
-| S3互換オブジェクトストレージ（ONTAPボリュームのみ） | オンプレミスのONTAPシステム | オンプレミスのONTAPシステム 
+| S3互換オブジェクトストレージ（ONTAPボリュームとKubernetesワークロードのみ） | オンプレミスのONTAPシステム | オンプレミスのONTAPシステム 
 |===
 リストアには以下の制限が適用されます：
 
@@ -174,3 +184,6 @@ NOTE: Wasabiは、現時点で唯一の認定されたS3互換オブジェクト
 
 
 NOTE: 「オンプレミス ONTAPシステム」とは、FAS、AFF、およびONTAP Selectシステムを指します。
+
+
+NOTE: NetApp Consoleのローカル展開では、オンプレミスのONTAPシステムにのみ復元できます。Cloud Volumes ONTAP、Amazon FSx for NetApp ONTAP、およびGoogle Cloud NetApp Volumesシステムはサポートされておらず、Google Cloud Storageから復元することはできません。

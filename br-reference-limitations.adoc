@@ -55,8 +55,7 @@ FlexVolボリュームにはそのような制限はありません。システ�
 [[backup-to-object-limitations-for-ontap-volumes]]
 == ONTAPボリュームのオブジェクトへのバックアップの制限
 
-* NetApp Console ローカル展開のバックアップとリカバリのプレビューリリースでは、オブジェクトストレージへのバックアップは ONTAP S3 と StorageGRID の宛先のみサポートされています。バックアップのアーカイブは、このプレビューリリースではサポートされていません。
-* データのバックアップ時、NetApp Backup and RecoveryはNetApp Volume Encryption（NVE）を維持しません。NVEボリューム上の暗号化データは、転送先への転送中に復号され、暗号化は維持されません。
+* データのバックアップ時、NetApp Backup and RecoveryはNetApp Volume Encryption（NVE）を維持しません。これは、NVEボリューム上の暗号化されたデータは、データが宛先に転送される際に復号され、暗号化は維持されないことを意味します。
 +
 これらの暗号化の種類についての説明については、https://docs.netapp.com/us-en/ontap/encryption-at-rest/configure-netapp-volume-encryption-concept.html["NetApp Volume Encryptionの設定 - 概要"^] 。
 
@@ -88,6 +87,20 @@ FlexVolボリュームにはそのような制限はありません。システ�
 * SM-BC 構成はサポートされていません。
 * ONTAPは、単一ボリュームから複数のオブジェクトストアへのSnapMirror関係のファンアウトをサポートしていません。そのため、この構成はNetApp Backup and Recoveryではサポートされていません。
 * オブジェクトストアのWORM/コンプライアンスモードは、現時点ではAmazon S3、Google Cloud Platform（GCP）、Azure、およびStorageGRIDでサポートされています。これはDataLock機能と呼ばれ、クラウド プロバイダインターフェイスではなく、NetApp Backup and Recovery設定を使用して管理する必要があります。
+
+
+
+
+[[object-storage-limitations-in-netapp-console-local-deployment]]
+=== NetApp Consoleローカル展開におけるオブジェクトストレージの制限
+
+NetApp Consoleのローカル環境への展開では、ワークロードをAmazon S3、Azure Blobストレージ、StorageGRID、ONTAP S3、およびS3互換オブジェクトストレージにバックアップできます。以下のオブジェクトストレージの制限が適用されます：
+
+* Google Cloud Storageはバックアップ先としてサポートされていません。
+* S3互換オブジェクトストレージは、ONTAPボリュームおよびKubernetesワークロードでのみサポートされます。
+* DataLockおよびアーカイブは、S3互換オブジェクトストレージへのバックアップではサポートされていません。
+* S3互換オブジェクトストレージの場合、Backup and Recoveryがバケットを作成します。既存のバケットを使用したり、バケットレベルの暗号化オプションを設定したりすることはできません。
+* MetroCluster構成は、S3互換オブジェクトストレージではサポートされていません。
 
 
 

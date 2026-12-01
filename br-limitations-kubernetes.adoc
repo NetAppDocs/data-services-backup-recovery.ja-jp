@@ -18,10 +18,17 @@ NetApp Backup and RecoveryにおけるKubernetesワークロードの現在の�
 
 
 
-[[limitation-in-the-backup-and-recovery-preview-for-netapp-console-local-deployment]]
-== NetApp Console ローカル展開のバックアップとリカバリプレビューにおける制限事項
+[[object-storage-limitations-in-netapp-console-local-deployment]]
+== NetApp Consoleローカル展開におけるオブジェクトストレージの制限
 
-NetApp Console ローカル展開のバックアップとリカバリのプレビューリリースでは、オブジェクトストレージへのバックアップは ONTAP S3 と StorageGRID の宛先のみサポートされています。バックアップのアーカイブは、このプレビューリリースではサポートされていません。
+NetApp Consoleのローカル環境への展開では、ワークロードをAmazon S3、Azure Blobストレージ、StorageGRID、ONTAP S3、およびS3互換オブジェクトストレージにバックアップできます。以下のオブジェクトストレージの制限が適用されます：
+
+* Google Cloud Storageはバックアップ先としてサポートされていません。
+* S3互換オブジェクトストレージは、ONTAPボリュームおよびKubernetesワークロードでのみサポートされます。
+* DataLockおよびアーカイブは、S3互換オブジェクトストレージへのバックアップではサポートされていません。
+* S3互換オブジェクトストレージの場合、Backup and Recoveryがバケットを作成します。既存のバケットを使用したり、バケットレベルの暗号化オプションを設定したりすることはできません。
+* MetroCluster構成は、S3互換オブジェクトストレージではサポートされていません。
+
 
 
 

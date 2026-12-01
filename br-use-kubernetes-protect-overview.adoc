@@ -2,7 +2,7 @@
 sidebar: sidebar 
 permalink: br-use-kubernetes-protect-overview.html 
 keywords: backing up, restoring, back up, backup, restore, cloud volumes ontap, aws, azure, s3, blob, google cloud, storagegrid, back up volumes, cloud backup, restore volumes, cost, on-premises ontap, onprem, applications, virtual machines, backup and recovery 
-summary: オンプレミスのONTAPシステムからAmazon Web Services、Microsoft Azure、Google Cloud Platform、およびStorageGRIDにKubernetesアプリケーションとアプリケーションデータを保護します。 
+summary: NetApp Backup and Recoveryを使用してKubernetesクラスタとアプリケーションを検出、管理、保護し、アーキテクチャ、メリット、利用可能なタスクについて確認します。 
 ---
 = NetApp Backup and Recoveryを使用したKubernetes保護のワークフロー
 :hardbreaks:

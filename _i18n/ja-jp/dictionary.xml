@@ -304,7 +304,6 @@
   <block id="ca73b42f56baa81e1c83e31ee5c53d42" category="list-text">アプリケーションを保護する</block>
   <block id="2fbb28a0f1560254b88f56b3632cf88b" category="list-text">ユーザー定義のバックアップを作成します（ NetApp Consoleから開始されたバックアップのみがサポートされます）</block>
   <block id="b26873df0260bdc332a7511f6823cf63" category="section-title">サポートされない構成</block>
-  <block id="f19c49e2c5af4fdef9d76da8243928b8" category="paragraph">次の構成はサポートされていません。</block>
   <block id="cdb8862d9056a26b77659ff387a78a8a" category="list-text">Role-Based Access Control（RBAC;ロールベース アクセス制御）</block>
   <block id="1b4b2f6cde4b6c047886b1173a267e75" category="list-text">KVMホストに直接接続されたディスク</block>
   <block id="5131ec6f366fecc1e6e217f1cd4771d5" category="list-text">複数の NFS マウント ポイントまたは共有にまたがるディスク</block>
@@ -318,8 +317,6 @@
   <block id="610c4dda883be7c31ce2aa927e41cbf3" category="list-text">オンデマンドクローンでは一括クローン操作はサポートされていません。</block>
   <block id="48eb10e94e95a9b97e6adf2461bb2f4c" category="list-text">I グループの選択はサポートされていません。</block>
   <block id="1a06992a918d8a2b5f17099991e12bd8" category="list-text">QOS (最大スループット) オプションの選択はサポートされていません。</block>
-  <block id="c9d65fa763d2cc6b7d1ec6b2064173f1" category="section-title">標準展開モードのみ</block>
-  <block id="049741838f023fe517d56fb49fca4bf4" category="paragraph">このNetApp Backup and Recoveryバージョンは、制限モードやプライベート モードではなく、標準展開モードでのみ動作します。</block>
   <block id="69f00f13235458fdbc6a24bbd1a8f61f" category="section-title">Windows クラスター名の制限</block>
   <block id="0f67c893fd78ba8f688aa9f30f974cfa" category="paragraph">Windows クラスター名にはアンダースコア (_) 文字を含めることはできません。</block>
   <block id="a37e6d42b388990856e2147bf78f7db9" category="section-title">SnapCenterの移行に関する問題</block>
@@ -487,7 +484,6 @@
   <block id="96a0097e03f12f94f7a956e1aa64c55f" category="list-text">*コンプライアンス モード*: S3 オブジェクト ロック バケットのコンプライアンス モードを有効にするには、このオプションを選択します。コンプライアンス モードでは、保持期間が終了するまで、ルート ユーザーを含むすべてのユーザーが保持設定を変更したりオブジェクトを削除したりすることはできません。</block>
   <block id="13564c74a155e253acf588af7b41c080" category="list-text">*バージョン管理*: S3 バケットのバージョン管理を有効にするには、このオプションを選択します。バージョニングを使用すると、バケット内にオブジェクトの複数のバージョンを保存できるため、バックアップやリカバリに役立ちます。</block>
   <block id="7db92dd7efdf06d451de19b3781f8e9c" category="list-text">*タグ*: S3 バケットのタグを選択します。タグは、S3 リソースを整理および管理するために使用できるキーと値のペアです。</block>
-  <block id="2e0fcab1edb478e0ed60f14f18213876" category="list-text">*暗号化*: S3 バケットの暗号化のタイプを選択します。オプションは、AWS S3 管理キーまたは AWS Key Management Service キーのいずれかです。  AWS Key Management Service キーを選択した場合は、キー ID を指定する必要があります。</block>
   <block id="041e82a49e6bf584cd99d83e1bafb066" category="list-text">*リソース グループ*: Azure リソース グループの名前を選択します。</block>
   <block id="b4f88e9494ba01afc4abc87164a307eb" category="section-title">バックアップターゲットの資格情報を変更する</block>
   <block id="784e8d94d56b7cca4512442d67485233" category="paragraph">バックアップ ターゲットにアクセスするために必要な資格情報を入力します。</block>
@@ -590,7 +586,6 @@
   <block id="8ea9fd29df4eb58092d8258c6ccf3ad8" category="inline-link-macro">Hyper-V ワークロードの検出</block>
   <block id="e902bc2010ef35580633bf1114aee5b3" category="doc">NetApp Backup and Recoveryを使用する前にバックアップ先を設定する</block>
   <block id="b5b8e67d6a37d24ad73c89e4c7ac8c9e" category="inline-link-macro">前提条件</block>
-  <block id="1ee0b624eb9dbd226bf2ec0c999c84a7" category="paragraph">始める前に、<block ref="2eebb303c5f465d9ddee1afb9c070240" category="inline-link-macro-rx"></block>環境の準備ができていることを確認します。</block>
   <block id="7fada33e4007d6c45f21f39f8f564f62" category="section-title">バックアップ先を準備する</block>
   <block id="5c3d455cdbdf9bcbee2d91ce05026e60" category="paragraph">次のバックアップ先を 1 つ以上準備します。</block>
   <block id="eb81063ae61d5b5a3059af16143055a7" category="list-text">NetAppStorageGRID。</block>
@@ -1351,7 +1346,6 @@
   <block id="f723331d05dbed04295347d7edb73fa3" category="paragraph">Microsoft Windows サポートされているバージョンに関する最新情報については、<block ref="c2340f294ea0edd3eaa143337cddb591" category="inline-link-rx"></block> 。</block>
   <block id="8040b4fad513368a5669f3681d48b011" category="cell">Microsoft SQL Serverのバージョン</block>
   <block id="77a4e05884d218396859b076fe873ecf" category="cell">SnapCenter Serverのバージョン</block>
-  <block id="f96c66a1ee22ab4b67bcd6c5fd09d7ea" category="admonition">SnapCenterがすでにある場合は、まずSnapCenterからインポートする前に前提条件を満たしていることを確認してください。見る<block ref="29f325191bf25e28eb924274ef794dd1" category="inline-link-macro-rx"></block>。</block>
   <block id="377d7f3bdbb0ca541cd20063d3b8fd91" category="cell">SQL Server ホスト上のプラグインの最小 RAM</block>
   <block id="0d642755e7f12f7563e3db33bd0c39cb" category="paragraph">1 GB</block>
   <block id="e186bfe968ef996cc7833e82e8f16ae2" category="cell">SQL Server ホスト上のプラグインの最小インストールおよびログ領域</block>
@@ -1838,7 +1832,6 @@
   <block id="c9a5ba4e4e25e36ee27ac853cc6ccad9" category="paragraph">次のONTAPクラスタ ネットワーク要件が必要です。</block>
   <block id="7a4cd48d2556ab6a4d68a5f982dd96ec" category="list-text">クラスタでは、コンソール エージェントからクラスタ管理 LIF への受信 HTTPS 接続が必要です。</block>
   <block id="b3351de0bd12665c9ae1483f66b4c092" category="list-text">バックアップするボリュームをホストする各ONTAPノードには、クラスタ間 LIF が必要です。これらのクラスタ間 LIF はオブジェクト ストアにアクセスできる必要があります。</block>
-  <block id="ba19de110cf302cad348741e35238b97" category="paragraph">クラスターは、バックアップおよび復元操作のために、クラスター間 LIF から Amazon S3 ストレージへのポート 443 経由の送信 HTTPS 接続を開始します。ONTAP はオブジェクト ストレージとの間でデータの読み取りと書き込みを行います。オブジェクト ストレージは開始することはなく、応答するだけです。</block>
   <block id="15791d531460b4c275e03017399fcd1a" category="inline-link">IPspacesについて詳しくはこちら</block>
   <block id="c96f0b5929f61d63c7ae3512d00fb22b" category="list-text">クラスタ間 LIF は、 ONTAP がオブジェクト ストレージに接続するために使用する _IPspace_ に関連付ける必要があります。<block ref="0edb32ced43734581c082142ee8a87a9" category="inline-link-rx"></block> 。</block>
   <block id="d23d9fa8bc8aada34e7bfaf673a1e1d7" category="paragraph">NetApp Backup and Recoveryをセットアップするときに、使用する IPspace の入力を求められます。これらの LIF が関連付けられている IPspace を選択する必要があります。これは、「デフォルト」の IPspace の場合もあれば、作成したカスタム IPspace の場合もあります。</block>
@@ -1861,7 +1854,6 @@
   <block id="13cd6093990a3e2c61bd412a51d79d85" category="list-text">Amazon VPC コンソールまたはコマンドラインを使用して、インターフェイスエンドポイント設定を作成します。<block ref="305e52fbffac106a7d23bf32a329bc5d" category="inline-link-rx"></block> 。</block>
   <block id="4adab5b6b391c43cf0cfd73c09d5bdf8" category="inline-xref">バックアップポリシーからS3権限を追加する</block>
   <block id="69edd5cf99ad52d9b232d589e3bac915" category="list-text">コンソール エージェントに関連付けられているセキュリティ グループ構成を変更します。ポリシーを「カスタム」（「フルアクセス」から）に変更し、<block ref="52cd24ecfd99d5b16a10d03c54f9d16b" category="inline-xref-macro-rx"></block>先に示したとおりです。</block>
-  <block id="41e9463232a3a509ddf5815706788caa" category="paragraph">プライベート エンドポイントへの通信にポート 443 (HTTPS) を使用している場合は、次の 4 つの手順に示すように、VPC S3 エンドポイントから証明書をコピーし、 ONTAPクラスターに追加する必要があります。</block>
   <block id="39bab378d876d4ae9f917360ff7b633a" category="list-text">AWS コンソールからエンドポイントの DNS 名を取得します。</block>
   <block id="5e292f93383a4d6087ce597649046c8e" category="inline-link">コンソールエージェントをホストするVMにログインする</block>
   <block id="3bff19ae7d277770ae3dbdc76ef590e1" category="list-text">VPC S3 エンドポイントから証明書を取得します。これを実行するには<block ref="0258d4e9486ca15370cfef9df4576fba" category="inline-link-rx"></block>次のコマンドを実行します。エンドポイントの DNS 名を入力するときは、先頭に「*」を置き換えて「bucket」を追加します。</block>
@@ -1909,11 +1901,9 @@
   <block id="99502accd75b1c001f0d4173b25e6554" category="inline-link">Azure Marketplace からのNetApp Consoleの提供</block>
   <block id="38b11d9697757c33227037f48357f555" category="list-text">NetApp Backup and Recovery BYOL ライセンスの場合、ライセンスの有効期間と容量にわたってサービスを使用できるようにするNetAppからのシリアル番号が必要になります。<block ref="706a4c6b2a498be3949e082e6d4f63b6" category="inline-link-macro-rx"></block>。</block>
   <block id="39476a4d8825e098719d72ca18619ed8" category="list-text">バックアップが保存されるオブジェクト ストレージ スペース用の Azure サブスクリプションが必要です。</block>
-  <block id="92cc6f012ccda72f0aac6364e38469e9" category="paragraph">ONTAP はオブジェクト ストレージとの間でデータの読み取りと書き込みを行います。オブジェクト ストレージは開始することはなく、応答するだけです。</block>
   <block id="e683c8d17cee340e56653758650f3736" category="list-text">ONTAP、コンソール エージェントからクラスタ管理 LIF への着信接続が必要です。コンソール エージェントは Azure VNet に配置できます。</block>
   <block id="b04d41e3b51c1f118a8384301436e19a" category="list-text">バックアップするボリュームをホストする各ONTAPノードには、クラスタ間 LIF が必要です。  LIF は、 ONTAP がオブジェクト ストレージに接続するために使用する _IPspace_ に関連付ける必要があります。<block ref="0edb32ced43734581c082142ee8a87a9" category="inline-link-rx"></block> 。</block>
   <block id="352e593026b22ecd240cab27c36a6aa8" category="paragraph">NetApp Backup and Recoveryをセットアップするときに、使用する IPspace の入力を求められます。各 LIF が関連付けられている IPspace を選択する必要があります。これは、「デフォルト」の IPspace の場合もあれば、作成したカスタム IPspace の場合もあります。</block>
-  <block id="4ac800b4e5d934f314da963c023ec8e3" category="list-text">ノードおよびクラスタ間 LIF はオブジェクト ストアにアクセスできます。</block>
   <block id="cf4f978809886b33abb134b8d95a53fa" category="list-text">ボリュームが配置されているストレージ VM に対して DNS サーバーが構成されています。方法を見る<block ref="f1c08d303d78e879204468f0ff96d977" category="inline-link-rx"></block>。</block>
   <block id="c6ab18cd48dd0f412dee7654780c4eef" category="list-text">必要に応じてファイアウォール ルールを更新し、 ONTAPからオブジェクト ストレージへのポート 443 経由のNetApp Backup and Recoveryサービス接続と、ストレージ VM から DNS サーバーへのポート 53 (TCP/UDP) 経由の名前解決トラフィックを許可します。</block>
   <block id="dc6287483bb6663eb24a6b4a97292566" category="section-title">Azure Blob をバックアップ先として準備する</block>
@@ -1942,11 +1932,9 @@
   <block id="697b9d2300ad9e2f011376f9c9a30392" category="inline-link">プライベートサービスコネクト</block>
   <block id="9e732328224283a367589142fc3fe33e" category="list-text">コンソール エージェントをデプロイする予定のサブネットで、プライベート Google アクセス (またはプライベート サービス接続) を有効にします。<block ref="befc9e6419c4dc26dd25bf8222d3c172" category="inline-link-rx"></block>または<block ref="d4dc822b3b70edddfbd179916941cf96" category="inline-link-rx"></block>ONTAPクラスタから VPC への直接接続があり、コンソール エージェントと Google Cloud Storage 間の通信を仮想プライベート ネットワーク（プライベート接続）内に維持する必要がある場合に必要です。</block>
   <block id="a4cee2fc0fbf35cc350b6c809b0fde73" category="paragraph">これらのプライベート アクセス オプションを設定するには、Google の指示に従ってください。  DNSサーバーが次のように設定されていることを確認してください。<block ref="473b30be766431f8982e4e0c5267a321" prefix=" " category="inline-code"></block>そして<block ref="3f4ca1d8ed90e1a3c0451eb42e58e5ef" prefix=" " category="inline-code"></block>正しい内部 (プライベート) IP アドレスに設定します。</block>
-  <block id="9bf928433eca6445ba8c673bbd9a593f" category="paragraph">NetApp Backup and Recovery の「検索と復元」機能を使用するには、Google Cloud BigQuery サービスにアクセスできるように、コンソール エージェントのロールに特定の権限が必要です。以下の権限を確認し、ポリシーを変更する必要がある場合は手順に従ってください。</block>
   <block id="ffbf3706aaca917bb444c0e043b76242" category="list-text">クラスタでNetApp Backup and Recoveryを有効にするには、Google の従量課金制（PAYGO）コンソール マーケットプレイス サービスに登録するか、 NetAppからNetApp Backup and Recovery BYOL ライセンスを購入して有効にする必要があります。これらのライセンスはあなたのアカウント用であり、複数のシステムで使用できます。</block>
   <block id="790d26489c45997a21657e1032ef8a80" category="inline-link">Google Marketplace のNetApp Consoleの提供</block>
   <block id="567eebb2c8dcb84a58c141c34281c85c" category="list-text">NetApp Backup and Recovery PAYGOライセンスの場合は、<block ref="fc23619b3d94dc329159dcc3a978d6af" category="inline-link-rx"></block> 。  NetApp Backup and Recoveryの課金は、このサブスクリプションを通じて行われます。</block>
-  <block id="a6dcd23c3ac238175abaf161ac1ebec0" category="list-text">バックアップを保存するオブジェクト ストレージ スペース用の Google サブスクリプションが必要です。</block>
   <block id="ad6104adc661a5f0a3b5810ddf2ab7de" category="paragraph">すべてのリージョンでオンプレミス システムから Google Cloud Storage へのバックアップを作成できます。サービスを設定するときに、バックアップを保存するリージョンを指定します。</block>
   <block id="3ef411ac53cdbf757b909d3733a52078" category="list-text">ONTAPクラスタは、バックアップおよび復元操作のために、クラスタ間 LIF から Google Cloud Storage へのポート 443 経由の HTTPS 接続を開始します。</block>
   <block id="12b49f489ea72468724070c09fc7f45d" category="list-text">ONTAP、コンソール エージェントからクラスタ管理 LIF への着信接続が必要です。コンソール エージェントは、Google Cloud Platform VPC に配置できます。</block>
@@ -2617,7 +2605,6 @@
   <block id="9bb2a93d78300596cc163d7db6b3b9df" category="list-text">NetApp Consoleに権限を付与するユーザー ロールに、特定の Google BigQuery 権限を追加する必要があります。<block ref="9c7ade8ea91ab46bd1070a55533599e2" category="inline-link-macro-rx"></block>。</block>
   <block id="8135b39070095e44ab3dd987121eb987" category="paragraph">以前に構成したコンソール エージェントでNetApp Backup and Recovery をすでに使用していた場合は、コンソール ユーザー ロールに BigQuery 権限を追加する必要があります。これらは検索と復元に必要です。</block>
   <block id="6f09a8c8e8b4f8b3acf1f96e43dca354" category="list-text">StorageGRIDおよびONTAP S3 の要件:</block>
-  <block id="2372538267040a6e644c149e870e7242" category="paragraph">構成に応じて、検索と復元を実装する方法は 2 つあります。</block>
   <block id="af3ebce56fa0a5a35a7cf28c6a856df6" category="list-text">アカウントにクラウド プロバイダーの資格情報がない場合、インデックス カタログ情報はコンソール エージェントに保存されます。</block>
   <block id="f92649b1217dc96d6552e63d3b09c966" category="paragraph">インデックス カタログ v2 の詳細については、インデックス カタログを有効にする方法に関する以下のセクションを参照してください。</block>
   <block id="a012283ea8d95b01145d9cf40ed732a2" category="list-text">プライベート (ダーク) サイトでコンソール エージェントを使用している場合、インデックス カタログ情報はコンソール エージェントに保存されます (コンソール エージェント バージョン 3.9.25 以上が必要です)。</block>
@@ -2643,7 +2630,6 @@
   <block id="4300f04b3b246dc89c6ca5cb70a34ae8" category="list-text">少なくとも 1 つのシステムがすでにインデックスされている場合は、復元ダッシュボードの [_検索と復元_] で [*インデックス設定*] を選択します。</block>
   <block id="171864fee506c24e95b7adac40adf8f2" category="list-text">システムに対して*インデックスを有効にする*を選択します。</block>
   <block id="d2495309d4c9f49400b1ac11f74d0726" category="paragraph">すべてのサービスがプロビジョニングされ、インデックス カタログがアクティブ化されると、システムは「アクティブ」として表示されます。</block>
-  <block id="ff16636545f34f569480118350496efa" category="paragraph">システム内のボリュームのサイズと、3 つのバックアップ場所すべてにあるバックアップ ファイルの数によっては、初期のインデックス作成プロセスに最大 1 時間かかる場合があります。その後は、最新の状態を維持するために、1 時間ごとに段階的な変更が透過的に更新されます。</block>
   <block id="2a35c64a629740823e349ab7d8194529" category="section-title">検索と復元を使用してボリューム、フォルダ、ファイルを復元する</block>
   <block id="7c6af367e4bdf86dd3785aace1789c9e" category="inline-xref">システムのインデックスを有効にしました</block>
   <block id="de3d19c77cb360691c924a85eb9b5af2" category="list-text">[検索と復元] セクションから、[検索と復元] を選択します。</block>
@@ -2849,7 +2835,6 @@
   <block id="d695edb19e936217c197c4df1f739de8" category="section-title">ONTAPとStorageGRIDの両方の証明書を作成する</block>
   <block id="017050da36669c0fe1d6ef36a222f1fb" category="paragraph">ONTAPとStorageGRID の両方で証明書を有効にする必要がある場合、設定ファイルは次のようになります。</block>
   <block id="956f7db1760826e0d78fce0504e6bc36" category="paragraph">* ONTAPとStorageGRIDの両方の設定ファイル*</block>
-  <block id="6787850a4ea9b3a4dba07fdb711fb596" category="summary">NetApp Backup and Recoveryの新機能について説明します。</block>
   <block id="441af08fd33d210b079342896edf5070" category="doc">NetApp Backup and Recoveryの新機能</block>
   <block id="b3f4950f8261377915f43d28700ec58c" category="paragraph">このNetApp Backup and Recoveryリリースには、次の更新が含まれています。</block>
   <block id="bef219d35a4468480b0ce759221cdceb" category="sidebar">NetApp Backup and Recoveryのドキュメント</block>
@@ -2987,7 +2972,6 @@
   <block id="9c01aed76561204d094a863f38d38ad2" category="paragraph">ボリュームの詳細が表示され、*スナップショット*、*レプリケーション*、または*バックアップ*を選択して、ボリュームのすべてのバックアップ ファイルのリストを表示できます。デフォルトでは、利用可能なスナップショットが表示されます。</block>
   <block id="d525060e9ad215c3aa2a00862d266e25" category="list-text">*既存のスナップショットをバックアップ コピーとしてオブジェクト ストレージにエクスポートする*: このシステムで選択したバックアップ スケジュール ラベル (たとえば、毎日、毎週など) に一致する、このシステムのボリュームのローカル スナップショットがある場合は、この追加プロンプトが表示されます。このボックスをオンにすると、すべての履歴スナップショットがバックアップ ファイルとしてオブジェクト ストレージにコピーされ、ボリュームの保護が最も完全になります。</block>
   <block id="7c5de50c41f0a8634817597808c6df4b" category="paragraph">NetApp Backup and Recovery はボリュームの初期バックアップを開始します。複製されたボリュームとバックアップ ファイルのベースライン転送には、プライマリ ストレージ システム データの完全なコピーが含まれます。後続の転送には、スナップショットに含まれるプライマリ データの差分コピーが含まれます。</block>
-  <block id="d35a77cfe575d13394b221b746fe1f0b" category="paragraph">クラスターに対してNetApp Backup and Recoveryをアクティブ化する前に、 NetAppからNetApp Backup and Recovery BYOL ライセンスを購入してアクティブ化する必要があります。このライセンスはオブジェクト ストレージへのバックアップと復元用です。スナップショットや複製されたボリュームを作成するのにライセンスは必要ありません。このライセンスはアカウント用であり、複数のシステムで使用できます。</block>
   <block id="4ae0ae424ac8104b3b6379720f5d11c7" category="list-text">*ローカル スナップショット*: ローカル スナップショットを作成します。</block>
   <block id="3a4f7228272f3d796e47dc3105df1408" category="paragraph">NetApp Backup and Recovery はボリュームの初期バックアップを開始します。複製されたボリュームとバックアップ ファイルのベースライン転送には、ソース データの完全なコピーが含まれます。後続の転送には、スナップショットに含まれるプライマリ ストレージ データの差分コピーが含まれます。</block>
   <block id="33b4029bcdc81d3d05791f1403584ca0" category="paragraph">オブジェクト ストレージへのスナップショット、レプリケーション、バックアップを管理するポリシーを作成できます。</block>
@@ -3025,7 +3009,6 @@
   <block id="67e93e04234f9801960d3d563faf4619" category="list-title">インデックスを有効にする手順</block>
   <block id="7c8150e957629e4f178e1453b244de4e" category="paragraph">NetApp Backup and Recoveryでは無料トライアルが提供されており、ライセンス キーなしでも一定期間使用できます。</block>
   <block id="38791ac6dfcab3a4a150d9b40eb83c4b" category="paragraph">次の 3 つのライセンス オプションから選択できます。</block>
-  <block id="24a3699faa66664ca496b9a5bd124662" category="list-text">*お客様独自のライセンスの使用 (BYOL)*: NetAppから期間ベース (1 年、2 年、または 3 年) および容量ベース (1 TiB 単位) のライセンスを購入します。提供されたシリアル番号をNetApp Consoleに入力してアクティブ化します。ライセンスは組織内のすべてのソース システムに適用されます。期間または容量制限に達した場合は更新が必要です。</block>
   <block id="248848332301b53df791d76f885827be" category="inline-link">NetApp Backup and Recovery PAYGOサブスクリプションを使用する</block>
   <block id="56a16935ca4475c6ad8f6940bbbaa577" category="list-text">*クラウド バックアップ*: Cloud Volumes ONTAPとオンプレミスのONTAPデータをバックアップします。</block>
   <block id="5051cac88a3b9ad2e2baad101b5e4862" category="list-text">*CVO Professional*: Cloud Volumes ONTAPとNetApp Backup and Recoveryをバンドルし、 Cloud Volumes ONTAPボリュームのバックアップを無制限に提供します (バックアップ容量はライセンスにカウントされません)。</block>
@@ -3058,7 +3041,6 @@
   <block id="a8c20c3f2c501cda4b216ab5d3a59157" category="list-text"><block ref="f9cc88ea2514d9b9242d31770690af88" category="inline-link-macro-rx"></block></block>
   <block id="5e763606a0239729deac991a560d57c0" category="list-text"><block ref="34e43cfade3963995cc048abf44b0989" category="inline-link-macro-rx"></block></block>
   <block id="b72cbffce68718636e4f9c2f1c2a8173" category="list-text"><block ref="f0a1a1822bca6dd563c941cbc831d447" category="inline-link-macro-rx"></block></block>
-  <block id="4db9a239be0f58f8e4742665ad2371e2" category="paragraph">検索と復元を有効にする前に、環境が次の要件を満たしていることを確認してください。</block>
   <block id="d0320c3b870d5944eb8c31ee83638872" category="paragraph">従来のインデックスを使用する場合の検索と復元の要件は次のとおりです。</block>
   <block id="9078cbf758e0949f0dca426e9aa6c0ce" category="list-text">NetApp NFSボリュームを使用する</block>
   <block id="063090df0880212c0ba8eec878096a21" category="doc">VMware ワークロードのプレビュー機能強化</block>
@@ -3111,7 +3093,6 @@
   <block id="28a03a8c8c98d85d8de8ad54702a82fa" category="list-text">複製されたワークロードからリストアする場合、ワークロードを元のオンプレミスのONTAPシステムまたは別のオンプレミスのONTAPシステムにリストアできます。</block>
   <block id="7580e90069a8f15fc27aabfe1ca9e800" category="list-text">表示されるメニューで、「*仮想マシンの復元*」を選択します。</block>
   <block id="17f7a448c0fdbce6c9a45d289bcf9e83" category="list-text">*データストア*: ドロップダウン リストから、スナップショットを復元するデータストアの名前を選択します。</block>
-  <block id="92ef4bdfd24483ff1f89cbc83ac91ce5" category="list-text">VM を、バックアップが作成された場所とまったく同じ場所に復元することも、別の場所に復元することもできます。</block>
   <block id="8e357ee9c7f7033fb2069bec01bfa7b5" category="paragraph">バックアップ ライフサイクル ジョブは、削除されたスナップショット、または削除待ちのキューにあるスナップショットをすべて追跡します。ONTAP 9.13 以降では、「ジョブ監視」ページで「保持」と呼ばれるすべてのジョブ タイプを表示できます。</block>
   <block id="192bfa3d569dc6662018c9e874cd07e8" category="paragraph">「保持」ジョブ タイプは、NetApp Backup and Recoveryによって保護されているボリューム上で開始されたすべてのスナップショット削除ジョブをキャプチャします。</block>
   <block id="81f2ef03318777ac36a4a73237288610" category="paragraph">通知センターには、多数のスナップショット、レプリケーション、クラウドへのバックアップ、復元イベントが表示されますが、電子メールアラートをトリガーするのは特定のイベントのみです。</block>
@@ -3548,7 +3529,6 @@
   <block id="3573adc4fce66bc7bb13c8f35b9d7e90" category="list-text">必要に応じて、保護グループに関連付けられている保護ポリシーを変更します。</block>
   <block id="1d30989467a5dda6a77c2158034a190b" category="paragraph">KVMワークロードサポートがNetApp Backup and Recoveryで一般提供（GA）されるようになりました。</block>
   <block id="403eb7104337d3b7cb0c9cbd6a28b588" category="section-title">一般提供（GA）でサポートされる Kubernetes ワークロード</block>
-  <block id="3103a41775992118299ff5a989897ac4" category="paragraph">次のアクションはサポートされていません：</block>
   <block id="6a4470b3ca7a52803928f40d397b0521" category="list-text">*KVM ワークロード*：</block>
   <block id="c4d36d8f4f3b72c9d5cac59995049781" category="list-text">*Hyper-V ワークロード*：</block>
   <block id="b6178e1ff85723d95932c36399cc61c2" category="list-text">*Kubernetes ワークロード*：</block>
@@ -3877,7 +3857,6 @@
   <block id="3e843348ced3f9e4c35fbe2e1319ecf5" category="paragraph"><block ref="b167760d93d5326c0be83a7248a528cb" prefix="" category="inline-code"></block></block>
   <block id="18925d044201253060ba6dfa01ea5700" category="paragraph">「Default」以外のIPspaceを使用している場合は、オブジェクトストレージにアクセスするための静的ルートの作成が必要になることがあります。</block>
   <block id="fb7c7bf4cc7539dceb5fac958b277143" category="list-text">デフォルトとは異なるIPspaceを使用している場合は、オブジェクトストレージにアクセスするために静的ルートを作成する必要があるかもしれません。</block>
-  <block id="2947f85112e3c257c3ac83e6fbdafb4e" category="list-text">デフォルト以外のIPspaceを使用している場合は、オブジェクトストレージにアクセスするための静的ルートの作成が必要になることがあります。</block>
   <block id="fcfda8ebf2d138d3fcac111b9373c707" category="paragraph">アーカイブストレージを使用するには、管理ノードのIPアクセスが必要です。</block>
   <block id="432eebe4a7604b59dce3cc920c1188ae" category="list-text">クラスタで ONTAP 9.11.1 以降が実行されている必要があります</block>
   <block id="39e9a2df2a2b2ec0f86c3e48b198f446" category="list-text">クラスタでONTAP 9.12.1以降が実行されている必要があります</block>
@@ -4167,12 +4146,10 @@
   <block id="b263d5ca79e3126d53a51eb3fd03ecac" category="list-title">NetApp ONTAP 構成要件</block>
   <block id="b7d0815f0ec0cd041cfc786c3cfad8b3" category="list-text">ONTAP バージョン 9.17.1 以降が必要です。</block>
   <block id="9e3bfb50997093a7d84dc23aa0af7c64" category="section-title">サポートされているアクション</block>
-  <block id="9a6bb04c2b277b55faab469f2d04692b" category="paragraph">S3互換ストレージへのバックアップ時にサポートされている操作は以下のとおりです：</block>
   <block id="1588002f4465aee8a1e35fc95dbebabd" category="list-text">オンプレミス ONTAP から サードパーティの S3 互換オブジェクトストアへの「crash consistent state（障害など予期しないシャットダウン時と同様）」の状態およびアプリケーション整合性スナップショットのバックアップ</block>
   <block id="00de0e91b8bfb37d4831f3333b8df9fa" category="list-text">コアデータ保護ワークフロー：バックアップ、リストア、およびバックアップ削除</block>
   <block id="21e1cea657da329388848ff59f3eea5d" category="list-text">NetAppサポート部門は、サードパーティ製のS3互換オブジェクトストアに関するすべてのサポートリクエストを受け付け、優先順位付けを行います。</block>
   <block id="a368c9277e64abd2f91bd6fdc8cafbda" category="section-title">サポートされていない機能と構成</block>
-  <block id="ad8f08e5de0a588e08fde1c710915292" category="paragraph">S3互換ストレージへのバックアップ時には、以下の機能および構成はサポートされません：</block>
   <block id="14c4b12c16f639eb6666730b4697ce83" category="list-text">Bring Your Own Bucket（BYOB）はサポートされていません</block>
   <block id="8aece3bac78e537459c41a699e7accbf" category="list-text">バックアップポリシーでのDataLockの有効化はサポートされていません</block>
   <block id="ad5d6d9517bd22f4e85d3889ae15dfbc" category="list-text">バックアップポリシーでのアーカイブモードの有効化はサポートされていません</block>
@@ -4180,7 +4157,6 @@
   <block id="f24ed73a450b9830eed5bd72f8f99e5d" category="list-text">MetroCluster 構成はサポートされていません</block>
   <block id="9190a06f227ac08e35f52b77ca071df6" category="list-text">クラウドベースの ONTAP 環境はサポートされていません。オンプレミスの ONTAP のみがサポートされています</block>
   <block id="b22e25eb401508f6e5d8658dc96e1743" category="section-title">注意事項</block>
-  <block id="fa7023792107a645d43e3fe6b861b948" category="paragraph">S3互換ストレージにバックアップを行う際は、以下の点に注意してください：</block>
   <block id="0d73a47a2cdaa77e5fe1479284fcc8ba" category="list-text">*パフォーマンスは保証されません*：NetApp製品はS3 APIのレイテンシとIOPSに影響を受けやすいです。サードパーティ製のオブジェクトストアは、同等のパフォーマンスを実現するために、AWS S3と同等のレイテンシとIOPSを提供する必要があります。NetAppは、オブジェクトストアのパフォーマンスに関するトラブルシューティングは行いません。</block>
   <block id="4ac196401fdad84265362b1b0e047ea0" category="list-text">*データ破損または損失に対する責任の免責*：NetAppは、サードパーティのS3オブジェクトストアの問題によって発生したデータ損失やサービス停止については、一切責任を負いません。</block>
   <block id="f8e460b636103f574efa0d2b39500fdc" category="list-text">*限定的な機能サポート*：サードパーティの S3 互換ターゲットでサポートされている機能セットは、ネイティブターゲット（AWS S3、Azure Blob、GCP、ONTAP S3、StorageGRID）で使用可能な機能のサブセットです。</block>
@@ -4249,7 +4225,6 @@
   <block id="9044dfb75ff38841e5c3112d327e52cf" category="admonition">Verda GitHub リポジトリ内のスクリプトは現状のまま提供されており、NetApp による公式サポートの対象外です。Trident Protect および Backup and Recovery 内の実行フックフレームワークのみが、NetApp によって公式にサポートされています。</block>
   <block id="746c4e9758e4e986d2c5f289c1d7e4ed" category="list-text">Wasabiオブジェクトストレージでテストおよび検証済み。また、MinIOおよびIBM Cloud Object Storageを使用した導入の成功事例もお客様から報告されています。</block>
   <block id="ea5b48c7d3f8b0a9e0a12672ffc2b29a" category="list-text">ワークロードの項目で *View* を選択すると、Kubernetes リソースが表示されます。</block>
-  <block id="a7ffc4809e4a33a20f30769fc3e62703" category="list-text">S3互換ストレージ（ONTAP Volumesワークロードのみ）</block>
   <block id="7229e78ecf33d07a5618d54695f22e2b" category="list-text">Microsoft Azure Blob ストレージ</block>
   <block id="6e61da6259c2e5766003325feb7a477a" category="list-text">保護するソースボリュームを選択する際は、一致するSnapLock設定を持つボリュームのみを選択できます。選択するボリュームは、すべてSnapLock機能が有効になっているか、すべてSnapLock機能が無効になっている必要があります。</block>
   <block id="fa428977bbfd079a1a152d734ac0da9a" category="list-text">*既存の SnapMirror および SyncMirror セカンダリ関係を使用する*：このオプションを有効にすると、既存の SnapMirror または SyncMirror 関係を使用して、指定されたデスティネーション クラスタにスナップショットを転送します。</block>
@@ -4304,8 +4279,6 @@
   <block id="c67660fa166ae58260874bbf6f9c5e4a" category="list-text">*エアギャップされたリソースのプレビューサポート*：NetApp Console のローカルデプロイメントで NetApp Backup and Recovery を実行している場合、エアギャップされた Kubernetes リソースを検出、保護、および復元できます。この機能は今回のリリースではプレビュー版です。</block>
   <block id="d1c241263c19a21db56b6d9aaeb83ca1" category="paragraph">今回のリリースでは、ONTAP Volumes ワークロードに以下の機能強化が導入されました。</block>
   <block id="3c8fad259371a43b707a7a3c64b147f6" category="list-text">*Backup and Recovery をアクティブ化せずに ONTAP システムとボリュームを検出*：Backup and Recovery をアクティブ化しなくても、システムとボリュームを検出できるようになりました。</block>
-  <block id="2c6cc6886b730f35083997c1321dcc78" category="list-text">NetApp Console ローカル展開のバックアップとリカバリのプレビューリリースでは、オブジェクトストレージへのバックアップは ONTAP S3 と StorageGRID の宛先のみサポートされています。バックアップのアーカイブは、このプレビューリリースではサポートされていません。</block>
-  <block id="5c09edc1ed9afb140af2607f91da29e1" category="section-title">NetApp Console ローカル展開のバックアップとリカバリのプレビューの制限</block>
   <block id="32e1c572f7e144c1646e5a596a5a1451" category="admonition">NetApp Console はプロジェクトを使用してフォルダー内のリソースを整理しますが、NetApp Console のローカル展開では、プロジェクトをフリートと呼びます。</block>
   <block id="c9f1fbd3541e041c7aefce17e569d706" category="list-text">Kubernetes クラスターに Trident Protect をインストールする手順を確認するには、インストール タイプの選択を選択してください：</block>
   <block id="c81c81c33dcdd7c4d24b501795cfae12" category="open-title">接続済みの検出</block>
@@ -4365,7 +4338,6 @@
   <block id="232ad6d71a356fe268501304d4498151" category="section-title">NetApp Console ローカル展開でバックアップとリカバリを使用する準備をする</block>
   <block id="0ba77f30bb461b885a18b790dc1c7fed" category="paragraph">NetApp Console ローカル展開で NetApp Backup and Recovery を使用するための準備として、以下の手順が必要です：</block>
   <block id="5fb18472c65b22e6aed72da32e038aec" category="list-text">初期 NetApp Console ローカル展開セットアップを完了する</block>
-  <block id="1a990df39107b1e639f4fd55a4b39ac5" category="list-text">プレビュー登録に申し込む</block>
   <block id="568f1f6b8bbc4b5eee65743da6e30afb" category="list-text">ユーザーにリソースへのアクセス権限を付与する</block>
   <block id="5d65636e37c16188531efc5248b04ea4" category="paragraph">この準備を完了するには、NetApp Console ローカルデプロイメントの組織管理者またはスーパー管理者ロールが必要です。</block>
   <block id="ac2d7625e323010740bb75ef56225b3d" category="inline-link">NetApp Console のローカル展開について</block>
@@ -4373,10 +4345,6 @@
   <block id="df25e49020c58ef73da6befa0eb72dd2" category="paragraph">まだ実行していない場合は、NetApp Console のローカル展開の初期設定を完了してください。初期設定を完了するには、データサービス（Backup and Recovery を含む）のライセンスを追加する必要があります。</block>
   <block id="6c67e4958bd3ecc4ebc2486fe40c9fb6" category="inline-link">NetApp Console ローカル展開の概要</block>
   <block id="2c6df80c002181573883566420c83445" category="paragraph"><block ref="2c6df80c002181573883566420c83445" category="inline-link-rx"></block></block>
-  <block id="33dff0ff51e9773f32a9999496de90ea" category="section-title">NetApp Backup and Recovery プレビュー登録に申し込む</block>
-  <block id="1081e691742befdfc0131302b893d29c" category="paragraph">NetApp Console ローカル展開で NetApp Backup and Recovery プレビューに登録する：</block>
-  <block id="29baeb7c31a3e708d97805f86fcb505a" category="inline-link">プレビュー登録フォームに記入してください</block>
-  <block id="4d405e082b9036b99ea8ef4d4c6b3cae" category="paragraph"><block ref="570de0e604bd7f8002cc6704e0146ea7" category="inline-link-rx"></block></block>
   <block id="a3b49aeb70a4060b1c36c4a694debc5c" category="inline-link">NetApp Console ローカル展開でストレージを追加する</block>
   <block id="5867ad8a560196a64df2278876df70c2" category="paragraph"><block ref="fd61760e9709a64e2426151a909b6045" category="inline-link-macro-rx"></block>。</block>
   <block id="83524f1d1d58a585ea5008790d8e85cf" category="paragraph">アイデンティティとアクセス管理について学び、ユーザーがそれぞれのタスクを実行するために必要な適切な権限を設定します。</block>
@@ -4567,22 +4535,16 @@
   <block id="c234b1583acaea4fed0749d70c41d549" category="listing-title">&lt;code&gt;status&lt;/code&gt;が&lt;code&gt;COMPLETED&lt;/code&gt;になるまで監視します：</block>
   <block id="6dee314e5a8212befbbb5550bcd8c82f" category="paragraph">Hyper-Vワークロードに関する現在の制限事項とサポートされていないアクションを NetApp Backup and Recovery で確認してください。</block>
   <block id="38ac42adbbba8d3dccfd49459843843b" category="paragraph">NetApp Backup and RecoveryにおけるKubernetesワークロードの現在の制限と回避策を確認します。</block>
-  <block id="c5e627d3d20d62858bf75231e8a6b069" category="section-title">NetApp Console ローカル展開のバックアップとリカバリプレビューにおける制限事項</block>
   <block id="e5d90e82b6c24e7b1bf837dd1bcb3d30" category="paragraph">アプリケーションの保護ポリシーを変更して別のバケットまたはセカンダリ レプリケーションターゲットを使用するようにした場合、保護が失敗する可能性があります。</block>
   <block id="bc6179de7a8daf3527ebf9b0cb22813f" category="paragraph">*回避策*：アプリケーションを削除して、再度追加してください。</block>
   <block id="ff153db4f04eca4f7c9d23cbf24832ca" category="paragraph">オブジェクトストレージのバックアップをセカンダリ システムへのレプリケーションとは別にスケジュールする 3-2-1 保護ポリシーを作成すると、保護機能が停止する可能性があります。</block>
   <block id="d3b7bd6b9f8e43ffaeabd7657a2f3cbf" category="paragraph">*回避策*：アプリケーションを削除して再度追加し、別の保護ポリシーで保護してください。</block>
   <block id="3ef0d14dd5ba3893ba5ae4cc69c94cc1" category="paragraph">NetApp Backup and RecoveryのKVMワークロードに関する現在の制限事項を確認してください。</block>
-  <block id="798ac9b16d850b63c695a19211c095a2" category="paragraph">以下のサポートされていないアクションと構成は、NetApp Backup and Recovery の KVM ワークロードに適用されます：</block>
-  <block id="8acb5e0d0dc309e88b026f4f7f1e2d6e" category="paragraph">KVMワークロードでNetApp Backup and Recoveryを使用する場合は、次の点に注意してください。</block>
   <block id="789a2f873b0793ecf5e90a772caa8f5a" category="list-text">QEMUゲストエージェントが保護対象の仮想マシン内で実行されていない場合、バックアップが失敗する可能性があります。この問題を回避するには、バックアップを開始する前に<block ref="c17d9742912ea08e0cfecda90a08c954" prefix=" " category="inline-code"></block>デーモンがVM上で実行されていることを確認してください。</block>
   <block id="b75d58390eb409a382b3ead59bb76e1b" category="paragraph">NetApp Backup and RecoveryにおけるOracle Databaseワークロードの現在の制限事項とサポートされていないアクションを確認してください。</block>
   <block id="ec144d60491c9b7494b24fab22346ba5" category="paragraph">以下の操作は、NetApp Backup and Recovery のプレビューリリースにおける Oracle Database ワークロードではサポートされていません：</block>
   <block id="1e59d3c74d22d3e5d64384e705814972" category="list-text">オフラインバックアップ</block>
   <block id="c728b6398b0adc1c246c74777c851609" category="doc">NetApp Backup and RecoveryにおけるVMwareワークロードの既知の制限事項</block>
-  <block id="8ac8c02c11eaa1d9959766cce1976a17" category="paragraph">NetApp Backup and RecoveryをVMwareワークロードに使用する前に、これらの制限事項を確認してください。</block>
-  <block id="110a38fe4e1b5c163030972dc1e6fcb1" category="paragraph">NetApp Backup and Recovery では、VMwareワークロードに対して以下の操作はサポートされていません。</block>
-  <block id="6fe822c21d3327b6f8a50b4706d29750" category="paragraph">NetApp Backup and Recovery を SQL Server ワークロードに使用する前に、これらの制限事項を確認してください。</block>
   <block id="ec7b6aa75e20b6c1f98b90eaa91956dd" category="paragraph">同じスケジュール階層（例えば、時間単位、日単位、週単位）を使用する複数のポリシーを、1つのリソースに割り当てることはできません。NetApp Backup and Recoveryでは、SnapCenterからこれらのリソースはインポートされません。</block>
   <block id="790e45bee6b9b2722c8890f6609e65dc" category="paragraph">SnapCenterポリシーが日単位と月単位の両方の間隔で繰り返される場合、NetApp Backup and Recoveryはそのポリシーをインポートしません。</block>
   <block id="9d7c966e226b2e5b8c254f831350fd73" category="paragraph">例えば、リソースに日次ポリシー（間隔が7日以下または7日を超えるもの）を関連付けると同時に、同じリソースに月次ポリシーを関連付けることはできません。</block>
@@ -4740,8 +4702,6 @@
   <block id="8a71a8b10a9a32997f519e79e760688c" category="paragraph">システムに変更を加える前に、オンデマンドバックアップを使用してデータを保護してください。</block>
   <block id="6c7f786a585215a0972dba032e54e883" category="list-text">「保護グループ」、「データストア」、または「仮想マシン」タブを選択します。</block>
   <block id="d112fdc953015b9428df6fb4b0d292e2" category="list-text">バックアップする保護グループまたは仮想マシンを選択してください。</block>
-  <block id="95be69974cb6ceeee9b82d51d01ea71b" category="doc">NetApp Backup and RecoveryによるHyper-Vワークロードの保護</block>
-  <block id="2ffb298144dea264e23cf17896e69764" category="paragraph">Hyper-V ワークロードを Amazon S3 または StorageGRID にバックアップし、オンプレミスの Hyper-V ホストにリストアできます。</block>
   <block id="1d7d9d286a1119ddef4be36aa4acd70a" category="list-text">オンサイトコピーはデータをすばやく復元するのに役立ち、オンサイトコピーが侵害された場合はオフサイトコピーを使用できます。</block>
   <block id="81d5467da5a0a78bc785f60e25a7e9ab" category="paragraph">Hyper-V ホストを追加してリソースを検出すると、NetApp Backup and Recovery は NetApp Hyper-V プラグインと NetApp SnapCenter Windows FileSystem プラグインを各 Hyper-V ホストにインストールし、仮想マシンの管理と保護を支援します。</block>
   <block id="0fd6babba68d2fd4448e2638ab09f251" category="paragraph">関連する Hyper-V VM をまとめて保護し、NetApp Backup and Recovery でバックアップ操作を管理するための保護グループを作成します。</block>
@@ -4779,7 +4739,6 @@
   <block id="6fb77b3a96aeb26b1b213a3ee9f43489" category="doc">KVM保護ワークフローとNetApp Backup and Recovery</block>
   <block id="4c15fb9f539297abd9ea7ba6f1dd828e" category="paragraph">管理対象の KVM VM とストレージ プールを NetApp Backup and Recovery で保護します。このサービスは、高速で、スペース効率に優れた、「crash consistent state（障害など予期しないシャットダウン時と同様）」の状態および VM 整合性のあるバックアップとリストア操作を提供します。</block>
   <block id="804ab46b786355e6ef77bb380bb9ef5b" category="paragraph">KVMホストとVMは、Apache CloudStackなどのプラットフォームで管理されている必要があります。NetApp Backup and Recoveryで保護する前に、これらのプラットフォームによる管理が必要です。</block>
-  <block id="cf624f445f5139e603793f5a607cba50" category="list-text">異なる種類のメディアを使用することで、いずれかのメディアが故障した場合でも復旧しやすくなります。</block>
   <block id="6a4312949d972ebb1ee14e7a69b92e9f" category="paragraph">NetApp Backup and Recoveryを使用して、KVMワークロードに対して以下のタスクを実行できます。</block>
   <block id="46db08abf554ebd12bcca03685205f9f" category="paragraph">保護グループを作成および管理することで、関連するKVM仮想マシンとストレージプールをまとめてバックアップできます。</block>
   <block id="b08729fd9df8ccd245408059c34e83d3" category="paragraph">保護したい仮想マシンとストレージプールをまとめて保護グループを作成します。</block>
@@ -5052,7 +5011,6 @@
   <block id="9dcb610eb7fc1df99b44186a98fc4b5e" category="paragraph">VMwareワークロードを復元するには、「復元」オプションを使用します。スナップショットは、名前で検索することも、フィルターを使用して検索することもできます。</block>
   <block id="d2c13a5475419a2bdefba9441d23d69e" category="paragraph">元の場所に復元する場合、保存先の vCenter、ESXi ホスト、データストア、または VM の名前を変更することはできません。復元操作は元の VM を上書きします。</block>
   <block id="a458030d19e46f0a0116b661602e322c" category="list-text">*仮想マシン名*：スナップショットを復元する仮想マシンの名前を入力してください。名前がデータストアに既に存在する VM と一致する場合、NetApp Backup and Recovery では、現在のタイムスタンプを付加することで名前を一意にします。</block>
-  <block id="0211e2d732bb838737c6766f16eba00d" category="paragraph">バックアップとリカバリのサポートは既にすべての ONTAP システムに組み込まれているため、追加のハードウェアやメディアゲートウェイは不要です。これにより、バックアップ作業が簡素化され、コスト効率も向上します。NetApp Console は、複数のリソースマネージャーや専門の担当者を必要とせずに、3-2-1 バックアップの全種類を含むあらゆるバックアップ戦略の実装を簡素化します。</block>
   <block id="44fda381215ef5661f32dc1e699061e5" category="list-text">Azureでは、NetApp Consoleは、Blobコンテナ用のストレージアカウントを持つ新規または既存のリソースグループを使用します。Consoleは<block ref="a7068b8d2b60241ce77a1051f3a66ed5" category="inline-link-rx"></block>デフォルトで使用されます。</block>
   <block id="d41d1b7af0b8dc5788dd05c499e6f2b1" category="section-title">NetApp Backup and Recovery の用語</block>
   <block id="2e9b961b339a75ec4a5e5ef4d6bed819" category="section-title">SnapCenterプラグインのホスト要件を満たしていることを確認します</block>
@@ -5648,7 +5606,6 @@
   <block id="74fbbc0e09dfc08bd2ae9fa2fa257555" category="list-text">ONTAPシステムの検出に使用するONTAPユーザーの<block ref="dc647eb65e6711e155375218212b3964" prefix=" " category="inline-code"></block>ログイン方法として、AMQPアプリケーションが有効になっていることを確認してください。これにより、スケジュールされたバックアップジョブがジョブモニターに表示されるようになります。ユーザー管理の手順については、<block ref="08349f0e2e31cf6e59517a8789874b25" category="inline-link-rx"></block>を参照してください。</block>
   <block id="2a6990e4544c8a19dcf0e20cd83f5c68" category="paragraph">一部のONTAP機能には特定のONTAPバージョンが必要です：</block>
   <block id="b81cecd98ea4b4f80df7b99bd8f7480e" category="paragraph">*Oracle Data Guardのサポート*：NetApp Backup and Recoveryは、Oracle Data Guardを使用して高可用性を実現するプライマリおよびスタンバイデータベースを保護するために、保護グループを使用することをサポートするようになりました。</block>
-  <block id="a1f64a2f11ad0edebf465c430dceffb3" category="list-text">NetApp Backup and Recoveryは現在、FlexGroupボリュームでホストされているHyper-V LUNの保護をサポートしていません。</block>
   <block id="2ff849b2bfb227ca5861a726eac745c4" category="list-text">複数のHyper-Vホスト上の仮想マシンを使用してリソースグループを作成することはできません。</block>
   <block id="d4877862cff89c6cc177b4a6402a008d" category="paragraph">Oracle Databaseホストは、インベントリページのワークロードリストに表示されます。</block>
   <block id="0b988f352bf3178a56bb9dbb7aa6f591" category="section-title">Oracle Databaseのインベントリを表示する</block>
@@ -5868,7 +5825,6 @@
   <block id="bc6d0492c51401fb2dbf19ed1efdf743" category="cell">クラウド認証情報管理</block>
   <block id="a37f9043116c528dc094be8481838512" category="cell">検出と構成</block>
   <block id="92c0342f0088c494151781581cdebf28" category="sidebar">レポートの作成と管理</block>
-  <block id="bc5bcedf77e0acce66a279cb724dbd32" category="summary">NetApp Backup and Recoveryは、さまざまなソースシステム、セカンダリ システム、およびオブジェクトストレージの保存先にわたるデータのバックアップと復元をサポートします。</block>
   <block id="c90a5bc7bdea22a409b45cfcf459d7b3" category="doc">NetApp Backup and Recoveryでサポートされているバックアップおよびリストア先</block>
   <block id="e1fa663563aa2eaa5720a18bc3040672" category="paragraph">NetApp Backup and Recoveryがワークロード全体のバックアップおよびリストア処理でサポートするソース システム、セカンダリ システム、およびオブジェクト ストレージの保存先を確認します。</block>
   <block id="a2664c8fe75ba35451cda6d3d76c3887" category="paragraph">NetApp Backup and Recoveryを使用すると、以下のソースシステムから、パブリックおよびプライベートのクラウド プロバイダ上の以下のセカンダリ システムおよびオブジェクトストレージにデータをバックアップできます。スナップショットはソースシステム上に保存されます。</block>
@@ -5879,7 +5835,6 @@
   <block id="9765ad2ecfd61a46ff868e7596bf496d" category="cell">バックアップ場所（オブジェクトストア）</block>
   <block id="989d412f8649103b82711fd2a6496fb7" category="cell">オブジェクトストレージ（バックアップ）から復元する際の宛先システム</block>
   <block id="a7ddc86f51fb1ec04d01ddbf0495d81b" category="cell">セカンダリ システムから復元する場合の宛先システム（レプリケーション）</block>
-  <block id="5b60dfac2d8db5a3a94b2b467544d041" category="cell">S3互換オブジェクトストレージ（ONTAPボリュームのみ）</block>
   <block id="539cc010bb759ffe50564a29f6fbef9c" category="list-text">Cloud Volumes ONTAP（レプリケーション）からのリストアは、Cloud Volumes ONTAPにのみ実行できます。ただし、AWSのCloud Volumes ONTAPは、Amazon FSx for NetApp ONTAPへのリストアもサポートしています。</block>
   <block id="51ae9820c23af6e8cd2cff960227905e" category="list-text">オンプレミスONTAP（レプリケーション）からのリストアは、オンプレミスONTAPにのみ実行できます。</block>
   <block id="626e006ac8db6b446207138d5cf010ce" category="list-text">ファーストパーティのAmazon FSx for NetApp ONTAPおよびGoogle Cloud NetApp Volumesからの復元（レプリケーション）は、それぞれのファーストパーティ システムにのみ実行できます。</block>
@@ -5888,7 +5843,6 @@
   <block id="02b9e49eaf4bb33c44ac78f611508983" category="list-text"><block ref="8a2e9895a1e6d62dcba998de2a0437b9" category="inline-link-macro-rx"></block>を参照してください。</block>
   <block id="2c5bb5704ae86803ccb12c75db519684" category="list-text">ボリュームデータの復元プロセス中にバックアップファイルのランサムウェアスキャンを実行する予定がある場合（クラウドバックアップでDataLockとランサムウェア保護を有効にしている場合）、クラウド プロバイダからも追加料金が発生します。</block>
   <block id="365539ae3de2669e3c6cab548aad4d26" category="list-text">*従量課金制（PAYGO）*：クラウド プロバイダのマーケットプレイスからサブスクリプションを登録し、バックアップされたデータ1GiBごとに料金を支払います（月額請求）。前払い金は不要です。初回登録時には30日間の無料トライアルをご利用いただけます。詳細については、<block ref="8edaf8cd3966d935673fb34ac864f172" category="inline-link-rx"></block>を参照してください。</block>
-  <block id="8d6692eb9790529eb1ce2fbbddff6c35" category="list-text">*期間契約*：AWSおよびAzureマーケットプレイスを通じて、6ヶ月または1年単位で利用可能です。年間契約は2種類あります：</block>
   <block id="59f6f208376adf1bce2f536112cf63ef" category="list-text">Google Cloud では、Console は Google Cloud ストレージ バケット用のストレージ アカウントを持つ、新規または既存のプロジェクトを使用します。</block>
   <block id="80943c1097ace1bb4d5af4689cf9afcf" category="admonition">クラウド プロバイダ環境から直接クラウドバックアップファイルを管理または変更すると、ファイルが破損し、サポートされない構成になる可能性があります。</block>
   <block id="9c6ba850dbc3d9fcb476c9a213b67c23" category="inline-link-macro">NetApp Backup and Recoveryを使用してONTAPボリュームのワークロードを保護する</block>
@@ -5950,8 +5904,6 @@
   <block id="84618cfc7eb2bbb4efbbd7209a02b83b" category="list-text"><block ref="84618cfc7eb2bbb4efbbd7209a02b83b" category="inline-link-macro-rx"></block></block>
   <block id="37f041132ba68784c19dbe8a3c6a5d54" category="list-text"><block ref="37f041132ba68784c19dbe8a3c6a5d54" category="inline-link-macro-rx"></block></block>
   <block id="dbc0ac8fb1f3ed243ea3e89e9cfc4781" category="sidebar">サポートされているバックアップおよび復元先</block>
-  <block id="e92c60b9dce59b8a708c12a44c8cd00c" category="list-text">Oracle Data Guard構成において現在スタンバイ状態にあるデータベースを元の場所に復元することは、現時点ではサポートされていません。代わりに別の場所に復元してください。</block>
-  <block id="d0ea0d089a51f4912e025340deac9c94" category="list-text">RACを使用するOracle Data Guard構成、およびOracle Active Data Guard構成はサポートされていません。</block>
   <block id="8ead40bfdf058563a49a6088340c0a5e" category="admonition">データベースがOracle Data Guard構成になっている場合は、プライマリホストとスタンバイホストを別々のホストとして追加してください。</block>
   <block id="cb3202cc77d4d07b32f7413c59f5764b" category="paragraph">このビューを使用すると、各ホスト名、各ホストがホストしているデータベースの数、デプロイメントモデル（クラスタ、Data Guard、スタンドアロンなど）、その他の情報などの詳細を確認できます。</block>
   <block id="024c370a5e2df8680dde3adb456bc63b" category="paragraph">Oracle Data Guardデータベースには、*Data Guard Primary*または*Data Guard Standby*というラベルが付けられます。スタンバイデータベースはデフォルトでは非表示になっています。これらを表示するには、*Type*フィルタで*Data Guard Standby*を選択します。各Oracle Data Guardデータベース名は、Oracle SIDの後に括弧で囲まれたデータベース名が続く形で表示されます。例：<block ref="6a829caf0294d3176c613fc594dbcc91" prefix=" " category="inline-code"></block>。</block>
@@ -6045,8 +5997,6 @@
   <block id="af5b92864ee19a6046f44a4dcbeff412" category="summary">NetApp Backup and Recoveryのバックアップ先を設定し、S3のアクセス許可を構成します。</block>
   <block id="5b0f91c8c1044fb8beeec5b242cbb8f4" category="doc">NetApp Backup and Recoveryのバックアップ先を設定する</block>
   <block id="2610c32b02b1aa22c851190258c0a9f8" category="paragraph">バックアップ先自体を設定したら、NetApp Backup and Recoveryのバックアップ先として追加します。NetApp Backup and Recoveryでバックアップ先を設定する方法の詳細については、<block ref="e9d8a620d44cb7462f7f9f0445b961ce" category="inline-link-macro-rx"></block>を参照してください。</block>
-  <block id="35688f7abd03ab84440a1f17987ed44a" category="list-text">Consoleエージェントに必要な権限があることを確認します。詳細については、<block ref="786337a6c3f652bea37da7603d8e4b64" category="inline-link-rx"></block>を参照してください。</block>
-  <block id="66fa99e99b0f64517ed9eb1d0350e9d4" category="list-text">サービスを有効化すると、バックアップウィザードでアクセスキーとシークレットキーの入力を求められます。これらの認証情報はONTAPクラスタに渡され、ONTAPがS3バケットにデータをバックアップおよびリストアできるようにします。そのためには、以下の権限を持つIAMユーザーを作成する必要があります。</block>
   <block id="433ade732ec646e469426cd3c852d024" category="paragraph">リストアには以下の制限が適用されます：</block>
   <block id="720216d3ffa8ba897d3e52c4b59e9b35" category="summary">NetApp Backup and Recovery UIでワークロードスイッチャーを使用して、ワークロード間を移動します。</block>
   <block id="3dd5087c729eafb34a6f91eebdb419c9" category="summary">カスタムリソースを使用して、Kubernetesアプリケーションのオンデマンドスナップショット、オブジェクトストアバックアップ、および3-2-1ファンアウトバックアップを作成し、サポートされているバックアップアノテーションを確認します。</block>
@@ -6075,9 +6025,7 @@
   <block id="96a0b58ae66c294f1e4106e8cde65005" category="summary">アノテーション、ネームスペース設定、およびストレージオプションを使用して、Kubernetes CRの復元操作をカスタマイズします。</block>
   <block id="5c45292b77004dabd2c0561d38498526" category="paragraph">復元操作では、これらの追加フィールドがサポートされます。</block>
   <block id="d0a8364865304e376250b1dc9020c077" category="paragraph">これらの注釈を使用して、システムの動作を設定します。注釈を設定しない場合、システムはデフォルト値を使用します。</block>
-  <block id="ba681af86d32b5260b2a4415a82cdb45" category="summary">オンプレミスのONTAPシステムからAmazon Web Services、Microsoft Azure、Google Cloud Platform、およびStorageGRIDにKubernetesアプリケーションとアプリケーションデータを保護します。</block>
   <block id="6b0edff1b90aee096a21fcc897184dad" category="paragraph">この図は、Kubernetesのバックアップとリカバリの構成要素と基本アーキテクチャ、およびデータのコピーを異なる場所に保存する方法を示しています：</block>
-  <block id="a2964cb94ab1ce8eb4bd93eb0737bb48" category="summary">NetApp Backup and Recoveryを使用して、オンプレミスのONTAPシステムからAmazon Web Services、Microsoft Azure、Google Cloud Platform、およびStorageGRIDにKVM仮想マシンを保護します。</block>
   <block id="1a6fc1a2851ff8b39a2024d12d77f9e7" category="paragraph">NetApp Backup and Recoveryを使用して3-2-1保護戦略を実装します。この戦略では、ソースデータの3つのコピーを2つの異なるストレージシステムに保存し、さらに1つのコピーをクラウドに保存します。3-2-1方式の利点は次のとおりです：</block>
   <block id="453329b8e2d180af3284725fb294605d" category="paragraph">保護グループを使用すると、以下のタスクを実行できます：</block>
   <block id="d6ffcc7ce2f7550460c3be2c99183527" category="paragraph">保護グループを編集することで、削除して再作成することなく、その詳細を変更できます。</block>
@@ -6169,7 +6117,6 @@
   <block id="4dc64963128ba9d5cbabb06f9097b4e0" category="paragraph">NetApp Backup and Recoveryは、ローカルスナップショット、レプリケーション、およびオブジェクトストレージバックアップを使用して、ONTAPワークロードを保護します。サポートされているワークロードとバックアップターゲット、およびライセンスとコストの仕組みについてご確認ください。</block>
   <block id="3d1386809818477693c4ea4d06f9fda5" category="list-text">3-2-1バックアップアーキテクチャでデータベースを保護する</block>
   <block id="dc873a4b7af5f586bee70a2c7f740079" category="paragraph">この画像は、各構成要素間の関係性を示しています。</block>
-  <block id="27f342b435806a9d84ce4e8c8ecc787b" category="paragraph">バックアップコピーは、NetApp Consoleがお客様のクラウドアカウントに作成するオブジェクトストアに保存されます。クラスタまたはシステムごとにオブジェクトストアが1つあり、Consoleはオブジェクトストアに次のように名前を付けます：<block ref="395f30b009fd80d4c1cba9bc07db445d" prefix=" " category="inline-code"></block>。このオブジェクトストアを削除しないでください。</block>
   <block id="03cec2dd90c3effcc9187681f30f671d" category="summary">システムの追加、ホスト要件の確認、UACリモート制限の無効化を行って、SnapCenter Microsoft SQL ServerリソースをNetApp Backup and Recoveryにインポートする準備をします。</block>
   <block id="c24c3eda4858a8e29034eacba18e0de1" category="paragraph">システムをConsoleに追加し、ホストの要件を確認し、ユーザーアカウント制御のリモート制限を無効にして、SnapCenter Plug-in for Microsoft SQL ServerからNetApp Backup and Recoveryにリソースをインポートする準備を行います。</block>
   <block id="dc4de08025fe9f1f6e718780a4ee3d84" category="paragraph">SnapCenterからリソースをインポートする前に、すべてのオンプレミスSnapCenterクラスタストレージをConsoleの*システム*ページに追加して、Consoleがホストリソースを正しく検出およびインポートできるようにしてください。</block>
@@ -6371,7 +6318,6 @@
   <block id="e32f3db58cd6a52e42519a253337192b" category="list-text">*ソースボリュームを選択する際の詳細情報*：ボリュームリストに、ボリュームタイプ、ボリュームスタイル、SnapLockタイプ、既存の保護、および保護の健常性が表示されるようになりました。「既存の保護」列は幅が広くなっているので、すべての保護インジケーター（スナップショット、レプリケーション、バックアップ）を確認できます。</block>
   <block id="14416421c32790bf85fab615846254ca" category="paragraph">ONTAPボリュームでNetApp Backup and Recoveryを使用する前に、バックアップ、レプリケーション、およびリストア操作に影響を与える既知の制限事項を確認してください。</block>
   <block id="e88a36fd67132b05254981c68926aab6" category="list-text">ボリューム A からボリューム B へのレプリケーション、およびボリューム B からボリューム C へのレプリケーションを行うカスケード構成はサポートされていません。ボリューム A からボリューム B へのレプリケーションはサポートされています。</block>
-  <block id="c861d15f37332a4a81b2f76e51b35a84" category="list-text">データのバックアップ時、NetApp Backup and RecoveryはNetApp Volume Encryption（NVE）を維持しません。NVEボリューム上の暗号化データは、転送先への転送中に復号され、暗号化は維持されません。</block>
   <block id="72bdf8f4dafb7832ebc8e2b3d79633e4" category="list-text">Amazon FSx for NetApp ONTAP（Kubernetesワークロードのみ）</block>
   <block id="f1fe406d251959b551346911bb9e70eb" category="cell">Amazon FSx for NetApp ONTAP（Microsoft SQL Server、Oracle Database、VMware、およびKubernetesワークロードのみ）</block>
   <block id="186470bf0d26e8e5ab1ee24f2acbb926" category="list-text">同一または異なるAWSリージョン内のAmazon FSx for NetApp ONTAP（Kubernetesワークロードのみ）</block>
@@ -6404,4 +6350,186 @@
   <block id="04a35b1151917e6e2edf6c0a9f15a50d" category="paragraph">Azure China（21Vianet）の Azure Blob ストレージにバックアップするには、China North 3 リージョンに標準モードで Console エージェントを導入する必要があります。オンプレミス、商用の Azure リージョン、または Azure Government にインストールした Console エージェントは、Azure China にバックアップできません。</block>
   <block id="0d991b21e1577bb99e1584cb4d19c7e7" category="paragraph">ConsoleエージェントがChina North 3リージョンに導入されている場合、Azure China (21Vianet) North 3リージョンのAzure Blobにバックアップを作成することもできます。その他のAzure Chinaリージョンはサポートされていません。Consoleエージェントはリージョンに基づいてAzure Chinaエンドポイントを自動的に使用し、バックアップ ストレージアカウントはConsoleエージェントのリージョンに作成されます。</block>
   <block id="b22f8f87a6f84f08822d17cd0f7f7bd3" category="paragraph">Azure China (21Vianet) の Azure Blob ストレージにバックアップするには、Console エージェントを中国北部 3 リージョンに標準モードでデプロイします。詳細については、上記に記載されている Azure バックアップ手順を参照してください。</block>
+  <block id="6981a7ac76beef64571ed0df6ed45985" category="paragraph">NetApp Consoleのローカル環境への展開では、ワークロードをAmazon S3、Azure Blobストレージ、StorageGRID、ONTAP S3、およびS3互換オブジェクトストレージにバックアップできます。以下のオブジェクトストレージの制限が適用されます：</block>
+  <block id="3b27f57239150e45aa9c107ed2ee3300" category="list-text">Google Cloud Storageはバックアップ先としてサポートされていません。</block>
+  <block id="30e7893bff9b5a5b6e39d087327a4e1d" category="list-text">S3互換オブジェクトストレージは、ONTAPボリュームおよびKubernetesワークロードでのみサポートされます。</block>
+  <block id="603c34e31d18bf5e00fb46faa7f2471c" category="list-text">DataLockおよびアーカイブは、S3互換オブジェクトストレージへのバックアップではサポートされていません。</block>
+  <block id="9b9421493704e6a411135c28f11bb3ac" category="list-text">S3互換オブジェクトストレージの場合、Backup and Recoveryがバケットを作成します。既存のバケットを使用したり、バケットレベルの暗号化オプションを設定したりすることはできません。</block>
+  <block id="b788a46b34a22e91244c3a27c1b050e6" category="list-text">MetroCluster構成は、S3互換オブジェクトストレージではサポートされていません。</block>
+  <block id="67ca9a0fbdb1bf4175c95f742faa5f47" category="doc">NetApp Consoleローカル展開GAリリースサポート</block>
+  <block id="098339c27d0be5b3f8fd9993cd80e708" category="paragraph">今回のリリースでは、NetApp Backup and Recoveryが、すべてのワークロードに対するNetApp Consoleローカル展開のGAリリースをサポートするようになりました。NetApp Consoleローカル展開は、お客様自身のインフラにインストールできるNetApp Consoleのスタンドアロン展開です。GAリリースでは、以下の新機能が提供されます：</block>
+  <block id="b91f291cb8c976137f88609b9cc73450" category="list-text">*バックアップターゲットとしてのAmazon S3*：FlexGroupボリュームを含むオンプレミスのONTAPボリュームをAmazon S3にバックアップし、それらのバックアップからリストアできるようになりました。新しいバケットを作成するか既存のバケットを使用し、DataLockを使用してバックアップを削除や変更から保護することができます。</block>
+  <block id="144e2fcf20ec794a4782201b99ebe190" category="list-text">*バックアップターゲットとしてのAzure Blob ストレージ*：FlexGroupボリュームを含むオンプレミスのONTAPボリュームをAzure Blob ストレージにバックアップし、そのバックアップからリストアできるようになりました。新しいストレージアカウントを作成することも、既存のアカウントを使用することもできます。</block>
+  <block id="434903ff47fd7731f2f6f83c72de31b6" category="list-text">*バックアップターゲットとしてのS3互換オブジェクトストレージ*：StorageGRIDおよびONTAP S3に加えて、オンプレミスのONTAPボリュームをWasabiやMinIOなどのサードパーティのS3互換オブジェクトストレージにバックアップできるようになりました。DataLock、アーカイブ、およびMetroCluster構成は、S3互換オブジェクトストレージではサポートされていません。</block>
+  <block id="793163208af6ed49102342cc707d204d" category="list-text">*AWSまたはAzureへのStorageGRIDアーカイブ*：低コストでの長期保存を目的として、古いStorageGRIDバックアップをAmazon S3（S3 GlacierまたはS3 Glacier Deep Archive）やAzure Blobストレージに階層化できるようになりました。</block>
+  <block id="a2d6553cbd29fbce765f60dd1752c33f" category="list-text">*AWS PrivateLinkサポート*：パブリックS3エンドポイントの代わりに、VPC内のプライベートS3インターフェイスエンドポイント経由でAmazon S3にバックアップトラフィックを送信できるようになりました。</block>
+  <block id="35b5807bec4382aaf4dbf481f0f91b54" category="list-text">*Azure Private Linkのサポート*：NetApp Backup and Recoveryでは、選択したサブネット内にストレージアカウント用のAzureプライベートエンドポイントを作成できるようになったため、バックアップトラフィックはプライベートネットワーク内に維持されます。</block>
+  <block id="1226814803f16fd6fa267c1b385b3e70" category="list-text">*プロキシサポート*：NetApp Backup and Recoveryは、NetApp Consoleのローカル環境で構成したプロキシ経由でクラウドトラフィックを送信できるようになりました。ログインの有無にかかわらず、明示的プロキシ、およびCA証明書を使用してTLSトラフィックを検査する明示的プロキシがサポートされています。透過型プロキシはサポートされていません。</block>
+  <block id="1f6abd17810c5eb72945cc33eeb38a8b" category="list-text">*ONTAP NFSボリューム上のインデックスカタログ*：ONTAP Volumes Search &amp; Restoreで使用されるインデックスカタログを、NetApp Consoleローカルデプロイメントクラスタのローカルストレージではなく、選択したONTAP NFSボリュームに保存できるようになりました。</block>
+  <block id="1fb13f11d46975ea7eb501507d354153" category="paragraph">NetApp Consoleのローカル展開では、Google Cloud Storageはバックアップ先としてサポートされていません。</block>
+  <block id="559d912b44ff1cafa5bcdee1d3a05238" category="inline-link">NetApp Console ローカルデプロイメントドキュメント</block>
+  <block id="5ee6a785963193c89bfa43f16cf1e165" category="paragraph">NetApp Consoleのローカル展開の詳細については、<block ref="e835725378f44b4c4e32afb093ffbc5e" category="inline-link-rx"></block>を参照してください。</block>
+  <block id="7d044ca02faad5d4a4e7a3b6689c21d9" category="section-title">Kubernetesワークロードの機能強化</block>
+  <block id="a2b9ddf2f00935d4a0fcd2a956396492" category="paragraph">今回のリリースでは、NetApp Backup and RecoveryでKubernetesワークロード向けに以下の機能強化が導入されました：</block>
+  <block id="e969e03f44a9ab7c8313029a3a6f165d" category="list-text">*エアギャップされたリソースのGAサポート*：NetApp Backup and RecoveryをNetApp Consoleのローカル環境で実行している場合、エアギャップされたKubernetesリソースを検出、保護、復元できます。この機能はプレビュー版ではなくなり、今回のリリースで一般提供が開始されました。</block>
+  <block id="6aa3584ec49d8aec9b2d24e1be9590af" category="list-text">NetApp Backup and Recoveryは、FlexGroupボリュームでホストされているHyper-V LUNの保護をサポートしていません。</block>
+  <block id="c29ea94a61f6c135906c8c5e6bf86a8f" category="list-text">S3互換オブジェクトストレージは、Hyper-Vワークロードではサポートされていません。</block>
+  <block id="78044c50998585c46d7f4ec86d8fc0b2" category="section-title">NetApp Consoleローカル展開におけるオブジェクトストレージの制限</block>
+  <block id="03f7b5c7c70113e013946a43e0d1aa7f" category="paragraph">これらのサポートされていないアクションと構成は、NetApp Backup and RecoveryのKVMワークロードに適用されます。</block>
+  <block id="f186a0f525159af32aa0d9edbac6eefe" category="paragraph">以下の操作はサポートされていません：</block>
+  <block id="6bdfa5e00736b29e6ff0b93f7b9ad85f" category="paragraph">以下の構成はサポートされていません：</block>
+  <block id="29fc78ad7b30ceab82a6fad5327f5e05" category="list-text">S3 互換オブジェクトストレージ</block>
+  <block id="7ede5e789c63d065af5c7578cd906baf" category="paragraph">NetApp Backup and RecoveryでKVMワークロードを使用する際は、以下の点に留意してください。</block>
+  <block id="f4d4adaabd0d37038a8ccd4764cb7c57" category="list-text">Oracle Data Guard構成におけるスタンバイデータベースの元の場所への復元はサポートされていません。代わりに別の場所に復元してください。</block>
+  <block id="386e0dee67849dbb2aeb43570d70c555" category="list-text">RACを使用するOracle Data Guard構成、およびOracle Active Data Guard構成はサポートされていません。</block>
+  <block id="29b209bf09d9dc6ec232cac11a975c5a" category="list-text">Oracle Databaseワークロードでは、S3互換オブジェクトストレージはサポートされていません。</block>
+  <block id="c76cb6edf872b1b22e1f82ea2f3dbb0b" category="paragraph">仮想マシンを保護する前に、VMwareワークロードに対してNetApp Backup and Recoveryがサポートしていないアクションと構成について理解しておいてください。</block>
+  <block id="310af4228bfcf7c35e2c4092f726489d" category="paragraph">NetApp Backup and Recoveryでは、VMwareワークロードに対する以下の操作と構成はサポートされていません：</block>
+  <block id="4212a56f9ad9a7b3075833acf1a04ac8" category="paragraph">データを保護する前に、SQL Server ワークロードに対する NetApp Backup and Recovery のオブジェクトストレージ、クローン、および SnapCenter の移行の制限事項を確認してください。</block>
+  <block id="dc4a7f35d91a219e75ecaad9eece5340" category="section-title">オブジェクトストレージの制限</block>
+  <block id="7a4da803ad435d25b3fd6e3f86b216fe" category="list-text">SQL Serverワークロードでは、S3互換のオブジェクトストレージはサポートされていません。</block>
+  <block id="baab0bf328a764b384d4ecab2375f4fa" category="list-text">データのバックアップ時、NetApp Backup and RecoveryはNetApp Volume Encryption（NVE）を維持しません。これは、NVEボリューム上の暗号化されたデータは、データが宛先に転送される際に復号され、暗号化は維持されないことを意味します。</block>
+  <block id="dfcc5638b052ba9e395a0479e9683d00" category="admonition">NetApp Consoleのローカル展開では、バックアップ先としてGoogle Cloud Storageはサポートされていません。Consoleのローカル展開では、*GCP*オプションは利用できません。</block>
+  <block id="add39b344107e6b91198d386347885ef" category="list-text">*暗号化*：S3バケットの暗号化の種類を選択してください。選択肢としては、AWS S3マネージドキーまたはAWS Key Management Serviceキーのいずれかがあります。AWS Key Management Serviceキーを選択する場合は、キーIDを指定する必要があります。</block>
+  <block id="9c045ccbeced14aae1f1a50ce09ab434" category="paragraph">開始する前に、<block ref="2eebb303c5f465d9ddee1afb9c070240" category="inline-link-macro-rx"></block> を確認して、環境の準備が整っていることを確認してください。</block>
+  <block id="b1f6c913f614580bab77183f35d00579" category="list-text">S3バケットを作成および管理するための権限。NetApp Consoleでは、これらの権限はConsoleエージェントに属します。Consoleエージェントを使用しないNetApp Consoleローカル展開では、これらの権限は、NetApp Consoleローカル展開に追加するAWS認証情報に属します。</block>
+  <block id="66399edccda6ddf28b4d1f2a4f92e7a7" category="list-text">S3バケットの作成および管理に必要な権限が付与されていることを確認してください：</block>
+  <block id="fd88ad6c365f411c5eaaf6a47df2b3c3" category="list-text">*NetApp Console*：Consoleエージェントに必要な権限があることを確認してください。詳細については、<block ref="786337a6c3f652bea37da7603d8e4b64" category="inline-link-rx"></block>を参照してください。</block>
+  <block id="752f698733006599b0d0a19cdbebb442" category="inline-link-macro">要件：NetApp Consoleのローカル展開</block>
+  <block id="0253c88f4baec8c45cf432bef7130102" category="list-text">*NetApp Consoleローカルデプロイメント*：AWS認証情報をNetApp Consoleローカルデプロイメントに追加し、AWSユーザーに必要な権限があることを確認します。権限リストについては、<block ref="12fa8dd10b7c68a0f19135ef779a93ef" category="inline-link-macro-rx"></block>を参照してください。</block>
+  <block id="219918d5b4b004209866693ffc822de1" category="list-text">サービスを有効化すると、バックアップウィザードでアクセスキーとシークレットキーの入力を求められます。これらの認証情報はONTAPクラスタに渡され、ONTAPがS3バケットへのデータのバックアップとリストアを行えるようにします。これらの認証情報を提供するには、以下の権限を持つIAMユーザーを作成してください。</block>
+  <block id="a05518ab5ea3f4f9d64621771a70c573" category="summary">NetApp Backup and Recoveryでのバックアップおよびリストア操作でサポートされているソースシステム、セカンダリシステム、オブジェクトストレージの保存先、およびリストア先を確認します。</block>
+  <block id="aa31b8a3eed9326532e88f77b4a21f85" category="paragraph">NetApp Consoleのローカル展開でサポートされるソース、セカンダリ、および宛先オブジェクトストレージに関する注意事項：</block>
+  <block id="72e5866896c633dd9f7915b09023d7e7" category="list-text">NetApp Consoleのローカル展開では、ソースおよびセカンダリシステムとしてオンプレミスのONTAPシステムのみがサポートされます。Cloud Volumes ONTAP、Amazon FSx for NetApp ONTAP、およびGoogle Cloud NetApp Volumesシステムはサポートされていません。</block>
+  <block id="c9a1cb10c77985f0d073771faaeb2bdb" category="list-text">Google Cloud Storageはバックアップ先としてサポートされていません。Amazon S3、Azure Blob、StorageGRID、ONTAP S3、およびS3互換ストレージがサポートされています。</block>
+  <block id="1f1f66d7b7f7d91d2dfa944b8ad318e2" category="list-text">S3互換ストレージは、ONTAPボリュームとKubernetesワークロードでのみサポートされます。</block>
+  <block id="3faea13f7b23bf7d48567f2d5880634d" category="cell">S3互換オブジェクトストレージ（ONTAPボリュームとKubernetesワークロードのみ）</block>
+  <block id="9a7ce11371e36c55873cec43213ed9f9" category="admonition">NetApp Consoleのローカル展開では、オンプレミスのONTAPシステムにのみ復元できます。Cloud Volumes ONTAP、Amazon FSx for NetApp ONTAP、およびGoogle Cloud NetApp Volumesシステムはサポートされておらず、Google Cloud Storageから復元することはできません。</block>
+  <block id="b48ecdf496ae98b229c33974ea94652c" category="doc">NetApp Backup and RecoveryでのHyper-Vワークロード保護について学ぶ</block>
+  <block id="3a058f311b7ad11a00807643da70e939" category="summary">NetApp Backup and Recoveryを使用してKubernetesクラスタとアプリケーションを検出、管理、保護し、アーキテクチャ、メリット、利用可能なタスクについて確認します。</block>
+  <block id="badef65b3b7b80675956a88dff1fca2d" category="summary">NetApp Backup and Recoveryを使用して、オンプレミスのONTAPシステムからクラウドプロバイダーにKVM仮想マシンとストレージプールをバックアップおよびリストアします。</block>
+  <block id="7422a9af2ea13721bd23904eefb02f1f" category="list-text">異なる種類のメディアを使用することで、ある種類のメディアが故障した場合でも復旧が可能になります。</block>
+  <block id="98c942670243c2a192d0b205b74078e2" category="paragraph">バックアップとリカバリのサポートはすべてのONTAPシステムにすでに組み込まれているため、追加のハードウェアやメディアゲートウェイは必要ありません。組み込みのサポートにより、バックアップ作業は簡単かつ費用対効果の高いものになります。NetApp Consoleは、複数のリソース管理者や専門の担当者を必要とせずに、3-2-1バックアップのあらゆるバリエーションを含む、あらゆるバックアップ戦略の実装を簡素化します。</block>
+  <block id="f4baca14ab9117888da5fa4ef73e27f3" category="list-text">仮想マシンを、バックアップを取得した場所と同じ場所、または別の場所に復元してください。</block>
+  <block id="f4da4d5b0c58b16029dface15138c261" category="list-text">*ライセンス持ち込み（BYOL）*：期間ベース（1年、2年、または3年）および容量ベース（1TiB単位）のライセンスをNetAppから購入します。提供されたシリアル番号をNetApp Consoleに入力して有効化します。このライセンスは、組織内のすべてのソースシステムを対象としています。契約期間または契約容量の上限に達した場合は、更新が必要です。</block>
+  <block id="1ba6a3aea08809468d62c22b3a304bc2" category="list-text">*期間契約*：AWSおよびAzureマーケットプレイスを通じて、6か月または1年単位で利用可能です。年間契約は2種類あります：</block>
+  <block id="4bcd831efce4e5ad72f203f354e75850" category="list-text">S3互換ストレージ（ONTAPボリュームワークロードのみ）</block>
+  <block id="203fd085328fcbe938b1dcdb1840eba1" category="paragraph">バックアップコピーは、NetApp Consoleがお客様のクラウドアカウント内に作成するオブジェクトストアに保存されます。Consoleはオブジェクトストアに次のように名前を付けます：<block ref="395f30b009fd80d4c1cba9bc07db445d" prefix=" " category="inline-code"></block>。このオブジェクトストアを削除しないでください。</block>
+  <block id="b95677226ca43cd39a8268c84a27ac84" category="admonition">NetApp Consoleのローカル展開では、オンプレミスのONTAPシステム（FAS、AFF、ONTAP Select）のみがサポートされます。Cloud Volumes ONTAP、Amazon FSx for NetApp ONTAP、およびGoogle Cloud NetApp Volumesシステムはサポートされていません。</block>
+  <block id="11d9928954ca4759ae00b5f225944674" category="admonition">NetApp Consoleローカル環境でのデプロイメントでは、バックアップ先としてGoogle Cloud Storageはサポートされていません。</block>
+  <block id="14afa29de0091b3612b9c0591ae6634b" category="admonition">すでにSnapCenterをご利用の場合は、SnapCenterからインポートする前に前提条件を満たしていることを確認してください。<block ref="29f325191bf25e28eb924274ef794dd1" category="inline-link-macro-rx"></block>を参照してください。</block>
+  <block id="3c30c42a5a13e3da2fd431baafbbdfd1" category="paragraph">NetApp Consoleのローカル展開では、Consoleエージェントを使用しません。NetApp Consoleのローカル展開でバックアップとリカバリを使用する場合は、このページのConsoleエージェントのセクションをスキップし、代わりに以下の要件を満たしてください。</block>
+  <block id="3b1c9cc94f204177cb36bb9c35092ba0" category="list-text">*認証情報*：NetApp Consoleのローカル環境にAWSアカウントの認証情報（アクセスキーIDとシークレットアクセスキー）を追加します。Backup and Recoveryは、バケットの作成と設定、および参照とリストア時のバックアップの読み取りにこれらを使用します。</block>
+  <block id="52c0089d4ae103a281d9ea4a8d13782a" category="list-text">*権限*：AWS ユーザーには、以下の操作を行うための権限が必要です。</block>
+  <block id="591b1043dbebacc485dcc85e100a82c1" category="list-text">S3バケットの作成と設定：タグ付け、暗号化、オブジェクトロック、ライフサイクルルール、バケットポリシー、所有権制御、パブリックアクセスブロック</block>
+  <block id="26e2d0f7dedac537a05a2f4fae666754" category="list-text">バックアップバケット内のオブジェクトを一覧表示、読み取り、削除する</block>
+  <block id="f9400d48de33d96b46555cb1b7bd6d62" category="list-text">独自の暗号化キーを使用する場合は、KMSキーを記述します</block>
+  <block id="8bc55e08c182b62feb0c1d35e7d29445" category="list-text">AWS PrivateLink を使用している場合は、VPCエンドポイント、VPC、およびリージョン（EC2）について説明してください。</block>
+  <block id="fc63a12021a2bbb73a6da050cd1d2144" category="list-text">バケットサイズメトリクスの読み取り（CloudWatch）</block>
+  <block id="e48580f65ea04e96f711ec7329b77f98" category="list-text">*ネットワーク*：</block>
+  <block id="21fcede11bc676f961f58669aa2d6911" category="list-text">ONTAPクラスタ間LIFは、S3エンドポイント、またはAWS PrivateLinkを使用する場合はVPCエンドポイントへのHTTPS（ポート443）アクセスが必要です。</block>
+  <block id="69c2a7f25ac294e379aea89c6e2aa513" category="list-text">NetApp Consoleローカルデプロイメントクラスターは、直接またはプロキシ経由で、以下のAWSエンドポイントへのHTTPSアクセスを必要とします：<block ref="01c64a3307cafaaa8b42b42ab15811ad" prefix=" " category="inline-code"></block>、<block ref="b08555ed1dcd670ad888a10ef4d28e6a" prefix=" " category="inline-code"></block>、<block ref="2a95541fc3f2489a901ff63e577469f9" prefix=" " category="inline-code"></block>、<block ref="8eb9c7203aa307d52efc0355ec6cdfaa" prefix=" " category="inline-code"></block>、および<block ref="794f1b79cfd5cd9113ffa864ca4824d6" prefix=" " category="inline-code"></block>。</block>
+  <block id="f2e92feb1d4b7caebf8b2c3379771f33" category="list-text">*プロキシ*：NetApp Consoleのローカル環境への導入でプロキシを設定した場合、Backup and Recoveryはプロキシ経由でAWSにリクエストを送信します。ONTAPからS3へのバックアップおよびリストアのデータ転送ではプロキシを使用しないため、ONTAPネットワークがAmazon S3に到達できることを確認してください。VPCエンドポイントを経由したS3へのトラフィックはプロキシを使用しません。VPCエンドポイントの検索やKMSリクエストなど、その他のAWSリクエストは引き続きプロキシを使用します。</block>
+  <block id="a6800f32060aaf3ed589b9766bae0367" category="list-text">*AWS PrivateLink*：要件については、<block ref="a9add63f8269701d766cf4e98ddd02f6" category="inline-xref-macro-rx"></block>を参照してください。</block>
+  <block id="98554c22b194c1dbd8b2a616cc4b1d7f" category="paragraph">クラスターは、バックアップおよびリストア処理のために、インタークラスターLIFからポート443経由でAmazon S3ストレージへのアウトバウンドHTTPS接続を開始します。ONTAPはオブジェクトストレージとの間でデータの読み書きを行います。オブジェクトストレージが接続を開始することはなく、応答するだけです。</block>
+  <block id="422ebb10f43399f357017a256190b3a4" category="paragraph">NetApp Consoleのローカル展開では、Backup and Recoveryはアクティベーションウィザードで選択したVPCエンドポイントのDNS名を検索し、バックアップデータをそこに送信するようにONTAPを設定します。NetApp Consoleのローカル展開からのバケット操作でも、同じエンドポイントを使用します。以下の要件が適用されます：</block>
+  <block id="0b7a2db239776660fea00270d1e5aabb" category="list-text">エンドポイントはバケットのリージョンにあるS3*インターフェース*エンドポイントであり、利用可能な状態です。</block>
+  <block id="a2123aa8af42b7c2731eb70be0883d49" category="list-text">データセンターからVPCへのプライベートネットワーク接続（サイト間VPNやAWS Direct Connectなど）が存在します。ONTAPのクラスタ間LIFとNetApp Consoleのローカル展開クラスタの両方に、この接続が必要です。</block>
+  <block id="0e849c497e087a27e2b47ec26fd8bc21" category="list-text">エンドポイントのセキュリティグループは、これらのネットワークからのインバウンドHTTPS（ポート443）を許可します。</block>
+  <block id="3a707642f2d983fd01576e44a940d182" category="list-text">ONTAPおよびNetApp Consoleのローカル展開で使用するDNSサーバーは、エンドポイント名<block ref="d03bcae888de568716051cfbfc14df8d" prefix="(" category="inline-code"></block>）をエンドポイントのプライベートIPアドレスに解決します。ホストファイルのエントリで名前を上書きしないでください。</block>
+  <block id="e4b6365430a1c6cca28f67b4699dd232" category="list-text">Amazon S3エンドポイントのCA証明書はONTAPクラスタにインストールされているため、ONTAPはHTTPS経由でエンドポイントに接続します。</block>
+  <block id="08705f4f59fdee12998f8edf0c4f944a" category="paragraph">アクティベーションウィザードで、クラスタ間LIFのIPspaceを選択し、*プライベートエンドポイント構成*を有効にして、VPCエンドポイントを選択します。Consoleエージェントのセキュリティグループに関する手順をスキップします。</block>
+  <block id="bf174e8bd7e494142f3523992f9a82b3" category="paragraph">プライベートエンドポイントとの通信にポート443（HTTPS）を使用している場合は、次の4つのステップに示すように、VPC S3エンドポイントから証明書をコピーしてONTAPクラスタに追加する必要があります。</block>
+  <block id="0b9d3251ca225dbd186a40fd813cd30f" category="paragraph">オプションで、パブリック接続またはプライベート接続を使用して、複製ボリューム用のセカンダリONTAPシステムに接続します。</block>
+  <block id="c32ec657b40122680fb3b9bede2c5550" category="list-text">*資格情報*：バックアップ先のサブスクリプションにアクセスできるAzure資格情報を、NetApp Consoleのローカルデプロイに追加します。</block>
+  <block id="fbe684e077eefbe081f8b82362035006" category="list-text">*権限*：この認証情報には、ストレージアカウントとそのキーを作成および読み取るための権限が必要です。プライベートエンドポイントを使用する場合は、プライベートエンドポイント、プライベートDNSゾーン、仮想ネットワークリンクを作成する権限と、仮想ネットワークおよびサブネットを読み取る権限も必要です。</block>
+  <block id="04b0586121d175da87c9d36884c8d67d" category="list-text">ONTAPのクラスタ間LIFは、プライベートエンドポイントを使用する場合はプライベートエンドポイント経由で、<block ref="170993a108aaad0b3a0b6d25e869767c" prefix=" " category="inline-code"></block>へのHTTPS（ポート443）アクセスが必要です。</block>
+  <block id="27317e0845b15d3e04bc9cc77dd572cf" category="list-text">NetApp Consoleローカルデプロイメントクラスターは、直接またはプロキシ経由で<block ref="91ff4b9f667fa25204de538ead3a0b93" prefix=" " category="inline-code"></block>、<block ref="fd2f556bb26a0ebe6e7a311ef485a6c4" prefix=" " category="inline-code"></block>、および<block ref="170993a108aaad0b3a0b6d25e869767c" prefix=" " category="inline-code"></block>へのHTTPSアクセスが必要です。</block>
+  <block id="bf69a288c4c19d072f8d499d8016c9f4" category="list-text">*DataLockおよびアーカイブ*：DataLockおよびAzureアーカイブストレージ階層は、NetApp Consoleと同様にサポートされています。</block>
+  <block id="5bef0c5855ed55f3ceb7ce3b96c514d3" category="list-text">*プロキシ*：NetApp Consoleのローカル環境への導入でプロキシを設定した場合、Backup and Recoveryはプロキシ経由でAzureにリクエストを送信します。ONTAPからAzure Blob storageへのバックアップおよびリストアのデータ転送でプロキシを使用することはないため、ONTAPネットワークがストレージアカウントに到達できることを確認してください。AWS PrivateLinkとは異なり、Azureプライベートエンドポイントへのトラフィックはプロキシから自動的には除外されません。一部のリストア処理（参照、ファイルとフォルダのリストア、ランサムウェアスキャン）では、Azureストレージへのトラフィックがプロキシ経由で送信されます。プライベートエンドポイントに到達するのは、プロキシがストレージアカウントをプライベートIPアドレスに解決した場合のみです。</block>
+  <block id="49ba8f2003e69ccacb40356a6ee7f3ba" category="list-text">*Azureプライベートエンドポイント*：要件については、<block ref="190950d8de68312b037f104d3c0d77e5" category="inline-xref-macro-rx"></block>を参照してください。</block>
+  <block id="cae47c5d7507b1ff4b0997fd3d27b746" category="list-text">ノードとクラスタ間LIFはオブジェクトストアにアクセスできます。</block>
+  <block id="38817973e3df875f792b8dea7a8be10a" category="paragraph">NetApp Consoleのローカル展開において、アクティベーションウィザードでサブネットを選択すると、バックアップとリカバリ：</block>
+  <block id="ca7202e19f354a8caee4f7d57d3955e4" category="list-text">そのサブネット内のストレージアカウントのプライベートエンドポイントを作成します</block>
+  <block id="1cc919687c4eb6b8bfa0114764ede9e5" category="list-text">プライベートDNSゾーンを作成または再利用し、<block ref="e04be574853033444300c087c27877da" prefix=" " category="inline-code"></block>ストレージアカウントのレコードを追加します</block>
+  <block id="63932971bfb4be6012cfd6a6f7c9b13b" category="list-text">プライベートDNSゾーンを仮想ネットワークにリンクします</block>
+  <block id="d267f12eefc013e6eab1dbfaac9900b4" category="paragraph">その後、ONTAPはプライベートIPアドレスを介してストレージアカウントに到達します。既にプライベートエンドポイントを自分で管理している場合は、作成を省略できます。以下の要件が適用されます：</block>
+  <block id="868dc6ffa72aea18150638a2273b4dcf" category="list-text">ONTAPクラスタ間LIF用に、データセンターから仮想ネットワークへのプライベートネットワーク接続（VPNやAzure ExpressRouteなど）が存在します。</block>
+  <block id="59c61df130e36dbdd94b8edb27e4121b" category="list-text">ONTAPが使用するDNSサーバーは、たとえばAzureプライベートDNSに転送するなどして、<block ref="170993a108aaad0b3a0b6d25e869767c" prefix=" " category="inline-code"></block>をプライベートエンドポイントのIPアドレスに解決します。</block>
+  <block id="d64279947fbbf875cae21ad8e4e31041" category="admonition">NetApp Consoleローカル環境でのデプロイメントでは、バックアップ先としてGoogle Cloud Storageはサポートされていません。このページの手順は、NetApp Consoleにのみ適用されます。</block>
+  <block id="9e7ec343e198dd4223bc3685b084e7c0" category="paragraph">NetApp Backup and Recoveryの「検索と復元」機能を使用するには、ConsoleエージェントがGoogle Cloud BigQueryサービスにアクセスできるように、ロールに特定の権限が必要です。以下の権限を確認し、ポリシーを変更する必要がある場合は、手順に従ってください。</block>
+  <block id="945c323da710ae9b13a3c60ffd9df9bd" category="list-text">バックアップを保存するオブジェクトストレージスペースを利用するには、Googleのサブスクリプションが必要です。</block>
+  <block id="7c9b862beb0f6b0e646d73860248f6e7" category="paragraph">ONTAPクラスターは以下のネットワーク要件を満たす必要があります：</block>
+  <block id="2fb1cebce7e05d624845cc53de7d1edb" category="paragraph">S3互換ストレージへのバックアップでは、以下の操作がサポートされます：</block>
+  <block id="f6e14e5fbce26d5dcc6c8183a2276a64" category="paragraph">S3互換ストレージへのバックアップでは、以下の機能と構成はサポートされていません：</block>
+  <block id="875fc6b801f2918dacfe4183a18cf01e" category="paragraph">S3互換ストレージにバックアップを行う際は、以下の点に注意してください：</block>
+  <block id="4639e33b35481fa64b4511543b3951b1" category="list-text">*接続の詳細*：オブジェクトストレージのエンドポイント（ホスト名またはIPアドレス、およびポート番号）、アクセスキー、およびシークレットキーが必要です。クラウドリージョンは必要ありません。</block>
+  <block id="d877f31e2885733d92710ae58b3887cb" category="list-text">*バケット*：Backup and Recoveryは、オブジェクトストレージ上にバケットを作成します。既存のバケットは使用できません。</block>
+  <block id="97a1dd61e6e50c2735be3d43f3291b0c" category="list-text">*ネットワークとDNS*：NetApp Consoleローカル展開クラスタとONTAPクラスタ間LIFの両方で、エンドポイントへのHTTPSアクセスが必要です。DNSでエンドポイントのホスト名を解決できる必要があります。</block>
+  <block id="8410a7146efb838eb1528a238d34b7b5" category="list-text">*証明書*：オブジェクトストレージへのバックアップまたはオブジェクトストレージからのリストアを行う各ONTAPクラスタに、エンドポイントの証明書に署名したCA証明書（ルート証明書およびすべての中間証明書）をインストールします。その後、ONTAPはHTTPS経由でエンドポイントに接続します。</block>
+  <block id="0562e0ffc6e5a539322b1330d1eec2a4" category="list-text">*プロキシ*：Backup and Recoveryは、S3互換ストレージに直接接続します。ただし、参照、ファイルとフォルダのリストア、およびランサムウェアスキャン操作は、NetApp Consoleのローカル環境で設定されたプロキシ経由でトラフィックを送信します。プロキシがオブジェクトストレージにアクセスできることを確認してください。</block>
+  <block id="ff2584998c42e8c086eb4425505e7ba4" category="list-text">*パフォーマンス*：バックアップとリストアの速度は、オブジェクトストレージに依存します。Amazon S3と同等のパフォーマンスを得るには、オブジェクトストレージが同等のレイテンシとIOPSを提供する必要があります。</block>
+  <block id="96bd82ce7f2c84df2bfd0a321d6e6305" category="paragraph">ONTAPクラスターは以下のネットワーク要件を満たす必要があります：</block>
+  <block id="fc329a617a3994a05292fdb2957e6baa" category="paragraph">ONTAPは、オブジェクトストレージとの間でデータの読み書きを行います。オブジェクトストレージは接続を開始することはなく、応答するだけです。</block>
+  <block id="34fb29d2c3700cf69b552c32d9c789d2" category="list-text">ノードのインタークラスタLIFはオブジェクトストアにアクセスできます（Consoleエージェントが「ダーク」サイトにインストールされている場合は不要です）。</block>
+  <block id="8843c5434d5b22360ff9a6454f2003c8" category="paragraph">検索と復元を有効にする前に、環境が以下の要件を満たしていることを確認してください：</block>
+  <block id="a3ef70715f5eefa78a028c0094b596c8" category="inline-xref">NetApp Consoleのローカル展開でインデックス付きカタログを有効にする</block>
+  <block id="5547217492042cf6b74800c3313d60ec" category="list-text">NetApp Consoleのローカル展開では、インデックス付きカタログを保存するためのONTAP NFSボリュームを用意する必要があります。要件と手順については、<block ref="07f13d4e1ed12086d8b1ac961d94e66c" category="inline-xref-macro-rx"></block>を参照してください。</block>
+  <block id="9052f56bbdf84bacb207d9a183c70bd8" category="paragraph">設定によっては、Search &amp; Restoreの実装方法は2種類あります：</block>
+  <block id="26f71820d52e460c85ea1dfd4235cdeb" category="list-text">3分未満でのグローバル検索効率</block>
+  <block id="ba47dc6ce0f0d734d6e15a3eee43faf4" category="list-text">ベースラインのインデックス作成にかかる最長期間は7日未満です。実際の所要時間は、環境によって異なります。</block>
+  <block id="5bd1d01c7bc12b548d6a31ff0516f831" category="inline-xref">NetApp Consoleのローカル環境での展開でインデックス付きカタログを有効にする</block>
+  <block id="228aca90c59e464b092940c43c9d819d" category="admonition">これらの手順は、Consoleエージェントを使用するNetApp Consoleに適用されます。NetApp Consoleのローカル環境への導入については、<block ref="5b4b6d8883643c19682b3d18bd92c233" category="inline-xref-macro-rx"></block>を参照してください。</block>
+  <block id="1c6da3a3f5baff2756ec2ac56db8129c" category="paragraph">システム内のボリュームのサイズと、3つのバックアップ場所すべてに存在するバックアップファイルの数によっては、初期インデックス作成プロセスに最大1時間かかる場合があります。その後は、最新の状態を維持するために、増分変更によって1時間ごとに透過的に更新されます。</block>
+  <block id="81a5d2125512443b0d76d33a5dd16f7f" category="paragraph">NetApp Consoleのローカル展開では、インデックス付きカタログは、お客様が提供するONTAP NFSボリュームに保存されます。カタログをNetApp Consoleローカル展開クラスタのローカルディスクに保存することはできません。ボリュームの提供は1回限りの作業であり、インデックス作成を機能させるために必要です。</block>
+  <block id="713eec2c2b34c2b22db1096b88ec84dc" category="paragraph">最初のシステムでインデックス作成を有効にすると、Backup and RecoveryでONTAPクラスタ、ストレージVM、ボリューム、NFSデータLIFを選択するように求められます。NetApp Consoleのローカル展開では、そのボリュームをNFS経由でマウントし、カタログをそのボリュームに保存します。インデックス作成が有効になっているすべてのシステムは、同じボリュームを共有します。</block>
+  <block id="551705bacc367306569170afabb0a315" category="list-title">ボリュームの要件</block>
+  <block id="4190212de44cf4c6c6d023c0820f827b" category="list-text">新規の空のボリュームを選択し、索引付きカタログ専用として使用してください。既に他のファイルが含まれているボリュームは選択しないでください。このようなボリュームのマウントまたはアンマウントは、約30分後に失敗します。失敗した場合は、もう一度試してください。</block>
+  <block id="aeddc21400f51671fcbd1eef1560edaf" category="list-text">ボリュームはオンラインで読み取り / 書き込み可能であり、ジャンクションパスがあり、少なくとも20GBの利用可能なスペースがある必要があります。Snapshotリザーブは20GBには含まれません。ボリュームをストレージVMのルートボリュームにすることはできません。</block>
+  <block id="f84f6b687e436c911791b99c7a6f4606" category="list-text">ストレージVMには、稼働しており、NetApp Consoleローカルデプロイメントクラスタからアクセス可能なNFSデータLIFが必要です。</block>
+  <block id="9fb4d9babd12ec50168b42b68939e392" category="list-text">ボリュームは、NetApp ConsoleローカルデプロイメントクラスターからのNFSアクセスを許可する必要があります。NFSバージョン4.0、4.1、および4.2がサポートされています。</block>
+  <block id="db5d93ebdf201f77b6588b5fa8a3729c" category="list-text">概算として、100GBには約10億個のインデックス付きファイルが格納されます。インデックス設定は、ボリュームの使用率が80%に達したときに警告を表示します。スペースを増やすには、ONTAPでボリュームを拡張します。</block>
+  <block id="e047ffd7aa869ee1c6803b5d3f42f8bc" category="paragraph-title">ONTAPでの推奨ボリューム設定</block>
+  <block id="401fb1ac8a36d8735892606a3bd6c7b0" category="paragraph">ONTAP System Manager（*ストレージ &gt; ボリューム &gt; 追加*）で、次の設定を使用してボリュームを作成します：</block>
+  <block id="51ac4bf63a0c6a9cefa7ba69b4154ef1" category="cell">設定</block>
+  <block id="689202409e48743b914713f96d93947c" category="cell">Value</block>
+  <block id="6f6cb72d544962fa333e2e34ce64f719" category="cell">サイズ</block>
+  <block id="9c3e7c9d262e00125f9ebf290755cdd9" category="cell">スナップショットリザーブのあとに20GBが使用可能になるよう、少なくとも25GBを指定します。または、スナップショットリザーブを0に設定します。</block>
+  <block id="05cc0e531c89a2617c0047161c8a7ddd" category="cell">読み取り / 書き込み</block>
+  <block id="7420b76eb6276efbe1211f3a42108fa9" category="cell">スペース ギャランティ</block>
+  <block id="c2410aebdf425dabcc65e546e506b03e" category="cell">なし（シンプロビジョニング）</block>
+  <block id="4994a8ffeba4ac3140beb89e8d41f174" category="cell">言語</block>
+  <block id="de33b8c14befe7999c181feb8bb9ed5e" category="cell"><block ref="073893668652e9d7dcdc99aec31706fa" prefix="" category="inline-code"></block></block>
+  <block id="a75d0e69bd02dcf9fa585e045bc16d84" category="cell">ジャンクション パス</block>
+  <block id="d5632af6e13829a6f07517f2a086fc49" category="cell">例：<block ref="99fdc2764e2acb967537853854825682" prefix=" " category="inline-code"></block></block>
+  <block id="2cc9fef60411d02c15d46fa0b52befa1" category="cell">セキュリティ形式</block>
+  <block id="15395d0642f86c5992abbca5e56e2b29" category="cell">UNIX</block>
+  <block id="1802d1d4bd979db1f71fe799386f1375" category="cell">UNIX 権限</block>
+  <block id="ccb0989662211f61edae2e26d58ea92f" category="cell">755</block>
+  <block id="28308b75485c8d08cee01c044705be69" category="cell">UNIXユーザーとグループ</block>
+  <block id="d89f3a35931c386956c1a402a8e09941" category="cell">10001</block>
+  <block id="0c4c7f0ab69bfd6dbcdd1a2a479e900d" category="cell">エクスポート ポリシー</block>
+  <block id="6ffbc5c11a6ba543fd579bc03c4fe095" category="cell">NetApp Consoleのローカル展開ノードのIPアドレスまたはそのサブネットに対する1つのルール。プロトコルはNFSで、読み取り専用、読み取り / 書き込み、およびスーパーユーザーアクセスには<block ref="36bcbb801f5052739af8220c6ea51434" prefix=" " category="inline-code"></block>を指定します。ボリュームにポリシーを割り当てます。</block>
+  <block id="85aacc24e11c509f233ce0e337737e47" category="cell">ルートボリュームのエクスポートポリシー</block>
+  <block id="c3b5dc8f14fc044c7f87cdaaa424c053" category="cell">ストレージVMのルートボリュームのエクスポートポリシーでは、同じクライアントからの読み取りアクセスを許可する必要があります。</block>
+  <block id="bab6250742273a27f5d25aaccd67220c" category="admonition">ノードのIPアドレスを確認するには、<block ref="f8c2123f5e655b932bb6d6abcd319d12" prefix=" " category="inline-code"></block>を実行し、<block ref="ed3c4cc766e82e656f4acaa4920ca8dd" prefix=" " category="inline-code"></block>列を使用します。</block>
+  <block id="2d3caff2807c7ffafb4df570a1b14d24" category="list-text">少なくとも1つのシステムがすでにインデックス化されている場合は、「検索と復元」の下にある「復元ダッシュボード」で「インデックス設定」を選択します。</block>
+  <block id="221815844132739a0484dd0e035d4463" category="list-text">プロンプトが表示されたら、インデックス付きカタログ用のONTAPクラスタ、ストレージVM、ボリューム、およびNFSデータLIFを選択します。</block>
+  <block id="af9f21a6695c823c50e9e91b9c946932" category="list-text">システムの「インデックス作成を有効にする」を選択します。</block>
+  <block id="fcf0bf302e53bb6a2dbd6b90762990eb" category="paragraph">NetApp Consoleローカル展開ではボリュームがマウントされますが、これには約7～9分かかります。索引付きカタログが有効化されると、システムは「アクティブ」と表示されます。</block>
+  <block id="1548f8dbf13bb3cd56fed26b8b39a828" category="list-title">知っておくべきこと</block>
+  <block id="b87c2f2bf1997d9314f6df522ab0266e" category="list-text">ボリュームをマウントしても、ファイルはコピーも移行もされません。既存のカタログデータはボリュームに移動されず、カタログデータもボリューム間で移動されません。既存のカタログを保持するには、インデックス作成を有効にする前に、ファイルをボリュームにコピーしてください。コピーされるファイルは、カタログを実行する非rootユーザーであるユーザーID 10001が所有している必要があります。</block>
+  <block id="35c1f6135d1c7b4b0674b53679cfa4a8" category="list-text">ONTAPでボリュームを拡張した場合、ボリュームをアンマウントして再度マウントするまで、Backup and Recoveryに新しいサイズは表示されません。ONTAPボリュームを拡張しても、永続ボリュームは自動的に拡張されません。</block>
+  <block id="a46e79d57c27a61d76cc50bd6a1182b5" category="list-text">ボリュームのマウント解除は後で行えます。マウントを解除すると、すべてのシステムでインデックス作成が停止します。ONTAPボリュームとそのデータは削除されません。</block>
+  <block id="4e2b3e842eb9e8f4239c814cdf2a4e4d" category="admonition">インデックス作成を無効にしないでください。インデックス作成を無効にすると、カタログファイルが破損する可能性があります。</block>
+  <block id="027b24008c186bb9d2c694417438c334" category="section-title">カタログボリュームをアンマウントします</block>
+  <block id="d349ea49305b22e4557f5071e608946c" category="paragraph">カタログボリュームの使用を停止する必要がある場合は、マウントを解除できます。</block>
+  <block id="5f5a0571f249e44b5237dab19acfb8c4" category="list-text">復元ダッシュボードの「検索と復元」で、「インデックス設定」を選択します。</block>
+  <block id="a23bb0b5fe2a7c3e5b0ec68610274ba6" category="list-text">*インデックスカタログストレージ*の下で、*カタログボリュームのマウント解除*を選択します。</block>
+  <block id="b91f23959690269fde0b9d1012a79be3" category="list-text"><block ref="7469a286259799e5b37e5db9296f00b3" prefix=" " category="inline-code"></block>と入力して確認します。</block>
+  <block id="3aebcc20b11c75da37cf207cbc7c2e3c" category="paragraph">アンマウントには約3～5分かかります。すべてのシステムでインデックス作成が無効になり、カタログはそのボリュームを使用しなくなります。ボリュームから何もコピーされず、ONTAPボリュームとそのデータは削除されません。インデックス作成を再度使用するには、*インデックス作成を有効にする*を選択し、ボリュームを選択します。</block>
+  <block id="db30ee13025248918e8deeb8873e3827" category="paragraph">ボリュームのマウント中、インデックス作成の有効化中、または再インデックスの実行中は、ボリュームをアンマウントすることはできません。</block>
+  <block id="5d4fdb9c414ef0c6e2850e812741b1ca" category="summary">NetApp Backup and Recoveryのリリース日ごとの新機能、機能強化、および修正点を確認します。</block>
+  <block id="ec6d9e81bff17ab38a80d5f456223f4a" category="section-title">2026年12月1日</block>
+  <block id="002e74123ace499e5181ca250c11455e" category="sidebar">Kubernetesワークロードの既知の制限事項</block>
 </blocks>

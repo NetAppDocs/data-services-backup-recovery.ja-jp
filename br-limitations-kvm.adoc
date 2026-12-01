@@ -16,16 +16,15 @@ summary: NetApp Backup and RecoveryでのKVMワークロードのサポートさ
 [role="lead"]
 NetApp Backup and RecoveryのKVMワークロードに関する現在の制限事項を確認してください。
 
-以下のサポートされていないアクションと構成は、NetApp Backup and Recovery の KVM ワークロードに適用されます：
+これらのサポートされていないアクションと構成は、NetApp Backup and RecoveryのKVMワークロードに適用されます。
 
 
 
 [[unsupported-actions]]
 == サポートされていないアクション
 
-次のアクションはサポートされていません：
+以下の操作はサポートされていません：
 
-* NetApp Console ローカル展開のバックアップとリカバリのプレビューリリースでは、オブジェクトストレージへのバックアップは ONTAP S3 と StorageGRID の宛先のみサポートされています。バックアップのアーカイブは、このプレビューリリースではサポートされていません。
 * VM のクローン、マウント、またはアンマウント
 * SANに保存されたVMを保護する
 * アプリケーションを保護する
@@ -37,13 +36,28 @@ NetApp Backup and RecoveryのKVMワークロードに関する現在の制限事
 [[unsupported-configurations]]
 == サポートされない構成
 
-次の構成はサポートされていません。
+以下の構成はサポートされていません：
 
 * Role-Based Access Control（RBAC;ロールベース アクセス制御）
 * KVMホストに直接接続されたディスク
 * 複数の NFS マウント ポイントまたは共有にまたがるディスク
 * RAWディスクフォーマット
 * NetFS以外のストレージプールタイプ（NetFSのみがサポートされます）
+* S3 互換オブジェクトストレージ
+
+
+
+
+[[object-storage-limitations-in-netapp-console-local-deployment]]
+== NetApp Consoleローカル展開におけるオブジェクトストレージの制限
+
+NetApp Consoleのローカル環境への展開では、ワークロードをAmazon S3、Azure Blobストレージ、StorageGRID、ONTAP S3、およびS3互換オブジェクトストレージにバックアップできます。以下のオブジェクトストレージの制限が適用されます：
+
+* Google Cloud Storageはバックアップ先としてサポートされていません。
+* S3互換オブジェクトストレージは、ONTAPボリュームおよびKubernetesワークロードでのみサポートされます。
+* DataLockおよびアーカイブは、S3互換オブジェクトストレージへのバックアップではサポートされていません。
+* S3互換オブジェクトストレージの場合、Backup and Recoveryがバケットを作成します。既存のバケットを使用したり、バケットレベルの暗号化オプションを設定したりすることはできません。
+* MetroCluster構成は、S3互換オブジェクトストレージではサポートされていません。
 
 
 
@@ -51,7 +65,7 @@ NetApp Backup and RecoveryのKVMワークロードに関する現在の制限事
 [[troubleshooting-notes]]
 == トラブルシューティングの注意事項
 
-KVMワークロードでNetApp Backup and Recoveryを使用する場合は、次の点に注意してください。
+NetApp Backup and RecoveryでKVMワークロードを使用する際は、以下の点に留意してください。
 
 * QEMUゲストエージェントが保護対象の仮想マシン内で実行されていない場合、バックアップが失敗する可能性があります。この問題を回避するには、バックアップを開始する前に `qemu-guest-agent`デーモンがVM上で実行されていることを確認してください。
 

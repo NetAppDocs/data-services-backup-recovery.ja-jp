@@ -91,7 +91,6 @@ link:br-start-enable.html#enable-backup-and-recovery-in-netapp-console["シス�
 NetApp Console ローカル展開で NetApp Backup and Recovery を使用するための準備として、以下の手順が必要です：
 
 * 初期 NetApp Console ローカル展開セットアップを完了する
-* プレビュー登録に申し込む
 * 少なくとも1つのストレージシステムを追加する
 * バックアップとリカバリを有効にする
 * ユーザーにリソースへのアクセス権限を付与する
@@ -111,17 +110,12 @@ https://docs.netapp.com/us-en/console-local/task-quick-start-console-setup.html[
 
 
 
-==== NetApp Backup and Recovery プレビュー登録に申し込む
-
-NetApp Console ローカル展開で NetApp Backup and Recovery プレビューに登録する：
-
-https://forms.cloud.microsoft/pages/responsepage.aspx?id=oBEJS5uSFUeUS8A3RRZbOmNJwiQYiM5EhCH6-tDLH1hUMzBMVUY4Vk5DNDlRRzlKV1dORUlKQkUwNS4u&route=shorturl["プレビュー登録フォームに記入してください"^]
-
-
-
 ==== ストレージシステムを追加する
 
 NetApp Backup and Recoveryでワークロードを保護するには、まずONTAPストレージシステムをNetApp Consoleに追加する必要があります。
+
+
+NOTE: NetApp Consoleのローカル展開では、オンプレミスのONTAPシステム（FAS、AFF、ONTAP Select）のみがサポートされます。Cloud Volumes ONTAP、Amazon FSx for NetApp ONTAP、およびGoogle Cloud NetApp Volumesシステムはサポートされていません。
 
 https://docs.netapp.com/us-en/console-local/task-add-systems.html["NetApp Console ローカル展開でストレージを追加する"^]
 
@@ -149,6 +143,9 @@ link:br-start-enable.html#enable-backup-and-recovery-in-netapp-console-local-dep
 == オブジェクト ストレージへのバックアップの要件
 
 オブジェクトストレージをバックアップターゲットとして使用するには、AWS S3、Google Cloud Storage、Azure Blob Storage、StorageGRID、またはONTAPのアカウントと、適切なアクセス権限の設定が必要です。
+
+
+NOTE: NetApp Consoleローカル環境でのデプロイメントでは、バックアップ先としてGoogle Cloud Storageはサポートされていません。
 
 
 
@@ -215,7 +212,7 @@ NFS上のVMware Virtual Machine File System（VMFS）およびVMware Virtual Mac
 SnapCenter Serverバージョン5.0以降が、既存のデータをSnapCenterからNetApp Backup and Recoveryにインポートするために必要です。
 
 
-NOTE: SnapCenterがすでにある場合は、まずSnapCenterからインポートする前に前提条件を満たしていることを確認してください。見るlink:concept-start-prereq-snapcenter-import.html["SnapCenterからリソースをインポートするための前提条件"]。
+NOTE: すでにSnapCenterをご利用の場合は、SnapCenterからインポートする前に前提条件を満たしていることを確認してください。link:concept-start-prereq-snapcenter-import.html["SnapCenterからリソースをインポートするための前提条件"]を参照してください。
 
 
 

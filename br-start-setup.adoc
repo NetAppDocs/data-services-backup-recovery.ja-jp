@@ -14,7 +14,7 @@ summary: NetApp Backup and Recoveryのバックアップ先を設定し、S3の�
 [role="lead"]
 StorageGRID、AWS、Azure などのオフサイトの場所を準備し、バックアップ先として使用できるように必要な権限を設定してください。
 
-始める前に、link:concept-start-prereq.html["前提条件"]環境の準備ができていることを確認します。
+開始する前に、link:concept-start-prereq.html["前提条件"] を確認して、環境の準備が整っていることを確認してください。
 
 
 
@@ -59,17 +59,22 @@ AWS をバックアップ先として準備するには、次の手順を実行�
 
 AWS S3 権限を 2 セット設定する必要があります。
 
-* コンソール エージェントが S3 バケットを作成および管理するための権限。
+* S3バケットを作成および管理するための権限。NetApp Consoleでは、これらの権限はConsoleエージェントに属します。Consoleエージェントを使用しないNetApp Consoleローカル展開では、これらの権限は、NetApp Consoleローカル展開に追加するAWS認証情報に属します。
 * オンプレミスのONTAPクラスターが S3 バケットのデータの読み取りと書き込みを行えるようにするための権限。
 
 
 .手順
-. Consoleエージェントに必要な権限があることを確認します。詳細については、 https://docs.netapp.com/us-en/console-setup-admin/reference-permissions-aws.html["NetApp Consoleポリシー権限"]を参照してください。
+. S3バケットの作成および管理に必要な権限が付与されていることを確認してください：
++
+** *NetApp Console*：Consoleエージェントに必要な権限があることを確認してください。詳細については、 https://docs.netapp.com/us-en/console-setup-admin/reference-permissions-aws.html["NetApp Consoleポリシー権限"]を参照してください。
+** *NetApp Consoleローカルデプロイメント*：AWS認証情報をNetApp Consoleローカルデプロイメントに追加し、AWSユーザーに必要な権限があることを確認します。権限リストについては、link:prev-ontap-backup-onprem-aws.html#requirements-for-netapp-console-local-deployment["要件：NetApp Consoleのローカル展開"]を参照してください。
 +
 
 NOTE: AWS中国リージョンでバックアップを作成する場合、IAMポリシーのすべての_Resource_セクションのAWSリソース名「arn」を「aws」から「aws-cn」に変更する必要があります。例： `arn:aws-cn:s3:::netapp-backup-*` 。
 
-. サービスを有効化すると、バックアップウィザードでアクセスキーとシークレットキーの入力を求められます。これらの認証情報はONTAPクラスタに渡され、ONTAPがS3バケットにデータをバックアップおよびリストアできるようにします。そのためには、以下の権限を持つIAMユーザーを作成する必要があります。
+
+
+. サービスを有効化すると、バックアップウィザードでアクセスキーとシークレットキーの入力を求められます。これらの認証情報はONTAPクラスタに渡され、ONTAPがS3バケットへのデータのバックアップとリストアを行えるようにします。これらの認証情報を提供するには、以下の権限を持つIAMユーザーを作成してください。
 +
  https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_create_for-user.html["AWS ドキュメント: IAM ユーザーに権限を委任するロールの作成"^]を参照してください。
 

@@ -4,7 +4,7 @@ permalink: br-use-hyperv-protect-overview.html
 keywords: backing up, restoring, back up, backup, restore, cloud volumes ontap, aws, azure, s3, blob, google cloud, storagegrid, back up volumes, cloud backup, restore volumes, cost, on-premises ontap, onprem, applications, virtual machines, backup and recovery 
 summary: オンプレミスのONTAPシステムからプライマリストレージおよびセカンダリストレージにHyper-V仮想マシンをバックアップし、リストアしてデータを保護します。 
 ---
-= NetApp Backup and RecoveryによるHyper-Vワークロードの保護
+= NetApp Backup and RecoveryでのHyper-Vワークロード保護について学ぶ
 :hardbreaks:
 :allow-uri-read: 
 :nofooter: 
@@ -15,8 +15,6 @@ summary: オンプレミスのONTAPシステムからプライマリストレー
 
 [role="lead"]
 NetApp Backup and Recovery を使用して、スタンドアロンの Hyper-V VM、フェールオーバークラスタインスタンス、および CIFS 共有上でホストされている SCVMM でプロビジョニングされた VM をバックアップおよびリストアします。
-
-Hyper-V ワークロードを Amazon S3 または StorageGRID にバックアップし、オンプレミスの Hyper-V ホストにリストアできます。
 
 NetApp Backup and Recoveryを使用して、ソースデータの3つのコピーを2つの異なるストレージシステムに、1つのコピーをクラウドに配置する3-2-1保護戦略を実装します。3-2-1方式の利点は次のとおりです：
 

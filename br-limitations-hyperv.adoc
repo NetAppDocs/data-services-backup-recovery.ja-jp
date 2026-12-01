@@ -23,8 +23,22 @@ Hyper-Vワークロードに関する現在の制限事項とサポートされ�
 
 NetApp Backup and Recoveryでは、Hyper-Vワークロードに対して以下の操作はサポートされていません：
 
-* NetApp Console ローカル展開のバックアップとリカバリのプレビューリリースでは、オブジェクトストレージへのバックアップは ONTAP S3 と StorageGRID の宛先のみサポートされています。バックアップのアーカイブは、このプレビューリリースではサポートされていません。
-* NetApp Backup and Recoveryは現在、FlexGroupボリュームでホストされているHyper-V LUNの保護をサポートしていません。
+* NetApp Backup and Recoveryは、FlexGroupボリュームでホストされているHyper-V LUNの保護をサポートしていません。
 * 複数のHyper-Vホスト上の仮想マシンを使用してリソースグループを作成することはできません。
 * Hyper-V の「プロセッサ互換性」設定に関係なく、異なる CPU ベンダー（Intel から AMD またはその逆）のシステム間で VM または VM データをリストアすることはできません。この設定は、同じベンダーの異なる世代（たとえば、Intel から Intel、または AMD から AMD）間の互換性のみをサポートします。
+* S3互換オブジェクトストレージは、Hyper-Vワークロードではサポートされていません。
+
+
+
+
+[[object-storage-limitations-in-netapp-console-local-deployment]]
+== NetApp Consoleローカル展開におけるオブジェクトストレージの制限
+
+NetApp Consoleのローカル環境への展開では、ワークロードをAmazon S3、Azure Blobストレージ、StorageGRID、ONTAP S3、およびS3互換オブジェクトストレージにバックアップできます。以下のオブジェクトストレージの制限が適用されます：
+
+* Google Cloud Storageはバックアップ先としてサポートされていません。
+* S3互換オブジェクトストレージは、ONTAPボリュームおよびKubernetesワークロードでのみサポートされます。
+* DataLockおよびアーカイブは、S3互換オブジェクトストレージへのバックアップではサポートされていません。
+* S3互換オブジェクトストレージの場合、Backup and Recoveryがバケットを作成します。既存のバケットを使用したり、バケットレベルの暗号化オプションを設定したりすることはできません。
+* MetroCluster構成は、S3互換オブジェクトストレージではサポートされていません。
 

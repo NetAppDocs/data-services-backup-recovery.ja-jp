@@ -2,7 +2,7 @@
 sidebar: sidebar 
 permalink: whats-new.html 
 keywords: 'what"s new, features, new, release notes, bugs, limitations, known issues, enhancements, fixes, backup, restore, NetApp Backup and Recovery, protection, sql server, workloads, volumes, snapshots' 
-summary: NetApp Backup and Recoveryの新機能について説明します。 
+summary: NetApp Backup and Recoveryのリリース日ごとの新機能、機能強化、および修正点を確認します。 
 ---
 = NetApp Backup and Recoveryの新機能
 :hardbreaks:
@@ -15,6 +15,46 @@ summary: NetApp Backup and Recoveryの新機能について説明します。
 
 [role="lead"]
 新機能、機能強化、および修正点については、NetApp Backup and Recovery を参照してください。
+
+
+
+[[01-december-2026]]
+== 2026年12月1日
+
+このNetApp Backup and Recoveryリリースには、次の更新が含まれています。
+
+
+
+[[netapp-console-local-deployment-ga-release-support]]
+=== NetApp Consoleローカル展開GAリリースサポート
+
+今回のリリースでは、NetApp Backup and Recoveryが、すべてのワークロードに対するNetApp Consoleローカル展開のGAリリースをサポートするようになりました。NetApp Consoleローカル展開は、お客様自身のインフラにインストールできるNetApp Consoleのスタンドアロン展開です。GAリリースでは、以下の新機能が提供されます：
+
+* *バックアップターゲットとしてのAmazon S3*：FlexGroupボリュームを含むオンプレミスのONTAPボリュームをAmazon S3にバックアップし、それらのバックアップからリストアできるようになりました。新しいバケットを作成するか既存のバケットを使用し、DataLockを使用してバックアップを削除や変更から保護することができます。
+* *バックアップターゲットとしてのAzure Blob ストレージ*：FlexGroupボリュームを含むオンプレミスのONTAPボリュームをAzure Blob ストレージにバックアップし、そのバックアップからリストアできるようになりました。新しいストレージアカウントを作成することも、既存のアカウントを使用することもできます。
+* *バックアップターゲットとしてのS3互換オブジェクトストレージ*：StorageGRIDおよびONTAP S3に加えて、オンプレミスのONTAPボリュームをWasabiやMinIOなどのサードパーティのS3互換オブジェクトストレージにバックアップできるようになりました。DataLock、アーカイブ、およびMetroCluster構成は、S3互換オブジェクトストレージではサポートされていません。
+* *AWSまたはAzureへのStorageGRIDアーカイブ*：低コストでの長期保存を目的として、古いStorageGRIDバックアップをAmazon S3（S3 GlacierまたはS3 Glacier Deep Archive）やAzure Blobストレージに階層化できるようになりました。
+* *AWS PrivateLinkサポート*：パブリックS3エンドポイントの代わりに、VPC内のプライベートS3インターフェイスエンドポイント経由でAmazon S3にバックアップトラフィックを送信できるようになりました。
+* *Azure Private Linkのサポート*：NetApp Backup and Recoveryでは、選択したサブネット内にストレージアカウント用のAzureプライベートエンドポイントを作成できるようになったため、バックアップトラフィックはプライベートネットワーク内に維持されます。
+* *プロキシサポート*：NetApp Backup and Recoveryは、NetApp Consoleのローカル環境で構成したプロキシ経由でクラウドトラフィックを送信できるようになりました。ログインの有無にかかわらず、明示的プロキシ、およびCA証明書を使用してTLSトラフィックを検査する明示的プロキシがサポートされています。透過型プロキシはサポートされていません。
+* *ONTAP NFSボリューム上のインデックスカタログ*：ONTAP Volumes Search & Restoreで使用されるインデックスカタログを、NetApp Consoleローカルデプロイメントクラスタのローカルストレージではなく、選択したONTAP NFSボリュームに保存できるようになりました。
+
+
+NetApp Consoleのローカル展開では、Google Cloud Storageはバックアップ先としてサポートされていません。
+
+NetApp Consoleのローカル展開の詳細については、 https://docs.netapp.com/us-en/console-local/["NetApp Console ローカルデプロイメントドキュメント"^]を参照してください。
+
+
+
+[[kubernetes-workloads-enhancement]]
+=== Kubernetesワークロードの機能強化
+
+今回のリリースでは、NetApp Backup and RecoveryでKubernetesワークロード向けに以下の機能強化が導入されました：
+
+* *エアギャップされたリソースのGAサポート*：NetApp Backup and RecoveryをNetApp Consoleのローカル環境で実行している場合、エアギャップされたKubernetesリソースを検出、保護、復元できます。この機能はプレビュー版ではなくなり、今回のリリースで一般提供が開始されました。
+
+
+Kubernetesワークロードの保護の詳細については、 https://docs.netapp.com/us-en/data-services-backup-recovery/br-use-kubernetes-protect-overview.html["NetApp Backup and Recoveryを使用したKubernetesワークロードの保護について説明します"^]を参照してください。
 
 
 

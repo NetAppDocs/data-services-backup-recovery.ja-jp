@@ -17,10 +17,10 @@ summary: Consoleエージェント、ONTAPクラスタ、およびバケット�
 NetApp Backup and Recoveryを使用して、オンプレミスのONTAPシステムからGoogle Cloud Storageおよびセカンダリストレージシステムにボリュームデータをバックアップします。環境を準備してから、バックアップを有効にします。
 
 
+NOTE: NetApp Consoleローカル環境でのデプロイメントでは、バックアップ先としてGoogle Cloud Storageはサポートされていません。このページの手順は、NetApp Consoleにのみ適用されます。
+
+
 NOTE: 「オンプレミスのONTAPシステム」には、 FAS、 AFF、およびONTAP Selectシステムが含まれます。
-
-
-NOTE: NetApp Backup and Recoveryのワークロードを切り替えるには、link:br-start-switch-ui.html["さまざまなNetApp Backup and Recoveryワークロードに切り替える"] 。
 
 
 
@@ -88,7 +88,7 @@ Google Cloud Platform VPC にコンソール エージェントがすでにデ�
 [[verify-or-add-permissions-to-the-console-agent]]
 === コンソールエージェントへの権限を確認または追加する
 
-NetApp Backup and Recovery の「検索と復元」機能を使用するには、Google Cloud BigQuery サービスにアクセスできるように、コンソール エージェントのロールに特定の権限が必要です。以下の権限を確認し、ポリシーを変更する必要がある場合は手順に従ってください。
+NetApp Backup and Recoveryの「検索と復元」機能を使用するには、ConsoleエージェントがGoogle Cloud BigQueryサービスにアクセスできるように、ロールに特定の権限が必要です。以下の権限を確認し、ポリシーを変更する必要がある場合は、手順に従ってください。
 
 .手順
 . の中で https://console.cloud.google.com["Google Cloud コンソール"^]、*役割*ページに移動します。
@@ -124,7 +124,7 @@ bigquery.tables.create
 ** NetApp Backup and Recovery BYOL ライセンスの場合、ライセンスの有効期間と容量にわたってサービスを使用できるようにするNetAppからのシリアル番号が必要になります。link:br-start-licensing.html["BYOLライセンスの管理方法を学ぶ"]。
 
 
-* バックアップを保存するオブジェクト ストレージ スペース用の Google サブスクリプションが必要です。
+* バックアップを保存するオブジェクトストレージスペースを利用するには、Googleのサブスクリプションが必要です。
 
 
 *サポート対象地域*
@@ -188,7 +188,7 @@ https://docs.netapp.com/us-en/ontap/data-protection/compatible-ontap-versions-sn
 * カスケード バックアップ アーキテクチャの場合は、セカンダリ システムで次の設定を構成します。
 
 
-次のONTAPクラスタ ネットワーク要件が必要です。
+ONTAPクラスターは以下のネットワーク要件を満たす必要があります：
 
 * ONTAPクラスタは、バックアップおよび復元操作のために、クラスタ間 LIF から Google Cloud Storage へのポート 443 経由の HTTPS 接続を開始します。
 +
@@ -197,7 +197,7 @@ ONTAPはオブジェクトストレージとの間でデータの読み取りと
 * ONTAP、コンソール エージェントからクラスタ管理 LIF への着信接続が必要です。コンソール エージェントは、Google Cloud Platform VPC に配置できます。
 * バックアップするボリュームをホストする各ONTAPノードには、クラスタ間 LIF が必要です。  LIF は、 ONTAP がオブジェクト ストレージに接続するために使用する _IPspace_ に関連付ける必要があります。 https://docs.netapp.com/us-en/ontap/networking/standard_properties_of_ipspaces.html["IPspacesについて詳しくはこちら"^] 。
 +
-NetApp Backup and Recoveryをセットアップするときに、使用する IPspace の入力を求められます。各 LIF が関連付けられている IPspace を選択する必要があります。これは、「デフォルト」の IPspace の場合もあれば、作成したカスタム IPspace の場合もあります。
+NetApp Backup and Recoveryをセットアップする際、使用するIPspaceの入力を求められます。各LIFが関連付けられているIPspaceを選択してください。これは、「Default」IPspace、または作成したカスタムIPspaceのいずれかになります。
 
 * ノードのクラスタ間LIFはオブジェクトストアにアクセスできます。
 * ボリュームが配置されているストレージ VM に対して DNS サーバーが構成されています。方法を見る https://docs.netapp.com/us-en/ontap/networking/configure_dns_services_auto.html["SVMのDNSサービスを構成する"^]。
