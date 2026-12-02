@@ -80,7 +80,7 @@ indexpage:
       url: "/br-use-hyperv-backup.html"
     - title: Hyper-V ワークロードを復元する
       url: "/br-use-hyperv-restore.html"
-  - title: Oracle Database ワークロードの保護（プレビュー）
+  - title: Oracle Databaseのワークロードを保護する
     links:
     - title: Oracle Databaseワークロードの保護の概要
       url: "/br-use-oracle-protect-overview.html"

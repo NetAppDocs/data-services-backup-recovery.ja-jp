@@ -34,3 +34,12 @@ NetApp Consoleのローカル展開の詳細については、 https://docs.neta
 
 
 Kubernetesワークロードの保護の詳細については、 https://docs.netapp.com/us-en/data-services-backup-recovery/br-use-kubernetes-protect-overview.html["NetApp Backup and Recoveryを使用したKubernetesワークロードの保護について説明します"^]を参照してください。
+
+
+
+[[oracle-database-workloads-supported-in-general-availability-ga]]
+=== 一般提供（GA）でサポートされるOracle Databaseワークロード
+
+Oracle Databaseワークロードのサポートはプレビュー状態ではなくなり、NetApp Backup and Recoveryで一般提供（GA）されるようになりました。
+
+Oracle Databaseワークロードの保護の詳細については、 https://docs.netapp.com/us-en/data-services-backup-recovery/br-use-oracle-protect-overview.html["NetApp Backup and Recovery を使用した Oracle Database ワークロードの保護について学ぶ"^]を参照してください。

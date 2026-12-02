@@ -69,7 +69,7 @@ NetApp Backup and Recoveryを使用して、次の目標を達成します。
 ** 参照link:br-use-hyperv-protect-overview.html["Hyper-V ワークロードを保護する"]。
 
 
-* *Oracle Database ワークロード（プレビュー）*：
+* *Oracle Databaseワークロード*：
 +
 ** データベースとログのバックアップと復元
 ** 保護グループを使用してバックアップタスクを管理する
@@ -189,7 +189,7 @@ NetApp Backup and Recovery は、次の種類のワークロードを保護し�
 * VMware VM とデータストア
 * KVMワークロード
 * Hyper-V ワークロード
-* Oracle データベース ワークロード (プレビュー)
+* Oracle Databaseのワークロード
 * Kubernetes ワークロード
 
 
