@@ -566,7 +566,6 @@
   <block id="c04e9a5a6565b2a7f08b4191d93602f6" category="inline-link">容量ベースのライセンスパッケージの詳細</block>
   <block id="015af6eddd6b75dc43fff454de1ee680" category="paragraph"><block ref="4167d6981fc6619a0d8f5d6e353e481b" category="inline-link-rx"></block>。</block>
   <block id="14c403304e8650321be08c9edd75c486" category="inline-link">価格の詳細については、 NetApp Intelligent Servicesのマーケットプレイス オファリングをご覧ください。</block>
-  <block id="2351127acb653fd60dafc73c8efcb79d" category="inline-link">AWSマーケットプレイスページ</block>
   <block id="54b98a81c2ba2da3e9c721b03a4585b5" category="inline-link">サブスクリプションをAWS認証情報に関連付ける</block>
   <block id="5f0364e373bcb99c02ad1b8359683908" category="inline-link">Cloud Volumes ONTAPライセンスのトピック</block>
   <block id="053b4884f108724f51751445f3fa132f" category="inline-link">ライセンスの追加について学ぶ</block>
@@ -1408,7 +1407,6 @@
   <block id="9433d8064a183eecdc4dfa1b31b38834" category="section-title">ライセンス要件を確認する</block>
   <block id="24790c42b1bf37869b41a6aa20ddf5c6" category="inline-link">このNetApp Consoleサブスクリプションを購読する</block>
   <block id="64289779bebaf8cc0ce33b611eb6a757" category="paragraph">NetApp Backup and Recovery PAYGO ライセンスの場合、 Cloud Volumes ONTAPとNetApp Backup and Recoveryの導入を可能にするコンソールサブスクリプションが AWS Marketplace で利用できます。必要がある<block ref="a350aeb54c129136f3cb09a489609ed9" category="inline-link-rx"></block>NetApp Backup and Recoveryを有効にする前に。  NetApp Backup and Recoveryの課金は、このサブスクリプションを通じて行われます。</block>
-  <block id="f062c8a9e747e29a4defb17fc9dcb980" category="paragraph">Cloud Volumes ONTAPデータとオンプレミスONTAPデータの両方をバックアップできる年間契約の場合は、<block ref="85c21eb306ec4bcbda7252ca6117fc5c" category="inline-link-rx"></block>その後<block ref="66edb03f721d828b96c57a65a5d56212" category="inline-link-rx"></block>。</block>
   <block id="ac311923d7cae9a2261e1a28ccabceeb" category="inline-link-macro">BYOLライセンスの管理方法を学ぶ</block>
   <block id="6d7779c55865d1ee0506bf917a25e1a1" category="paragraph">NetApp Backup and Recovery BYOL ライセンスの場合、ライセンスの期間と容量にわたってサービスを使用できるようにするNetAppからのシリアル番号が必要です。<block ref="706a4c6b2a498be3949e082e6d4f63b6" category="inline-link-macro-rx"></block>。コンソール エージェントとCloud Volumes ONTAPシステムをダーク サイトに展開する場合は、BYOL ライセンスを使用する必要があります。</block>
   <block id="03dede9dbf02bb174b558becfaf59f88" category="section-title">コンソールエージェントを準備する</block>
@@ -5984,7 +5982,6 @@
   <block id="bc51bfda2e7610cae22ddbdc7886c11c" category="list-text">クラウド プロバイダのマーケットプレイスから年間契約を購入します。このオプションは、NetApp Consoleにのみ適用されます。</block>
   <block id="38e3b6ba2e12f601ec1a6ae9f709aba8" category="list-text">クラウド プロバイダのマーケットプレイスから従量課金制（PAYGO）ライセンスをサブスクライブします。このオプションはNetApp Consoleにのみ適用されます。</block>
   <block id="06a064ff4bdcfe862b3eb47c3d8c36dc" category="paragraph">NetAppのBring-your-own licenseは、1年、2年、または3年の期間で提供されます。オブジェクトストレージに保護するデータに対してのみ料金が発生します。この料金は、オブジェクトストレージにバックアップされるソースワークロードの（効率化前の）使用済み論理容量に基づいて計算されます。ONTAPボリュームの場合、この容量はフロントエンドテラバイト（FETB）とも呼ばれます。ローカルスナップショット、またはONTAPセカンダリストレージへのレプリケーションのみで保護されているデータは、ライセンス容量には含まれません。</block>
-  <block id="13cf035f36e1255397ec94cee9909f1a" category="list-text">マーケットプレイスページから年間契約に申し込むことができます。マーケットプレイスページからサブスクリプションを設定し、そのサブスクリプションを<block ref="27ae98f2c176396a8d2e3220ca89cfda" category="inline-link-rx"></block>、<block ref="35143aefa2eebeb6c38d75fe43736264" category="inline-link-rx"></block>、またはGCPの認証情報に関連付けます。ConsoleではAWS認証情報にアクティブなサブスクリプションを1つしか割り当てることができないため、この年間契約サブスクリプションを使用してCloud Volumes ONTAPシステムの料金も支払う必要があることに注意してください。</block>
   <block id="9f0c29444b852668fe049b40115cdc19" category="summary">NetApp Backup and RecoveryにNetApp ConsoleまたはConsoleローカル環境への導入経由でログインし、VMware、KVM、Oracle、Kubernetesなどのワークロードを検出して管理します。</block>
   <block id="af5b92864ee19a6046f44a4dcbeff412" category="summary">NetApp Backup and Recoveryのバックアップ先を設定し、S3のアクセス許可を構成します。</block>
   <block id="5b0f91c8c1044fb8beeec5b242cbb8f4" category="doc">NetApp Backup and Recoveryのバックアップ先を設定する</block>
@@ -6538,4 +6535,16 @@
   <block id="808660b0b4a334db2719398df8b4393e" category="list-text">Backup and Recoveryがリカバリポイントをマウントするために使用する場所を選択してください。オブジェクトストアからのマウントはサポートされていません。</block>
   <block id="4f5a36592b79c5a274f1c98a0058ff9b" category="list-text">*Oracle Databaseワークロード*：</block>
   <block id="074fcb15db6c0ac8d8845d884bd99f2b" category="list-text">Oracle Databaseのワークロード</block>
+  <block id="68cc6bb1a2bf7f6c688ff5cc85a59454" category="list-text">マーケットプレイスページから年間契約に申し込むことができます。マーケットプレイスページからサブスクリプションを設定し、そのサブスクリプションを<block ref="27ae98f2c176396a8d2e3220ca89cfda" category="inline-link-rx"></block>、<block ref="35143aefa2eebeb6c38d75fe43736264" category="inline-link-rx"></block>、またはGCPの認証情報に関連付けます。</block>
+  <block id="bc9cd2b65fe67eefd53289a613187a03" category="inline-link-macro">AWS Marketplace の単独掲載</block>
+  <block id="d78465374b1f7f89632c372083bbbc62" category="inline-link-macro">Essentialsパッケージ</block>
+  <block id="04e25fc3137b765fc3ffb26f59ca3de2" category="list-text"><block ref="b4fbd4fcfb9366a7fca23eaabc01d1c7" category="inline-link-macro-rx"></block>を通じてCloud Volumes ONTAPを展開する場合、そのライセンスをサブスクリプションに別途使用できます。スタンドアロンライセンスをProfessionalプランからEssentialsプランに変換する必要があります。詳細については、<block ref="8942c1958561671fa1b434c1aa6bf78d" category="inline-link-macro-rx"></block>を参照してください。</block>
+  <block id="40cbbd6ccb4704622b53425644552137" category="paragraph">単独の出品を使用しない場合は、この年間契約サブスクリプションを使用してCloud Volumes ONTAPシステムの料金も支払う必要があります。単独の出品を使用しない場合、ConsoleでAWS認証情報に割り当てることができるアクティブなサブスクリプションは1つだけです。</block>
+  <block id="d82596e557e6f79eb7fded81a0a1e281" category="inline-link-macro">単独出品</block>
+  <block id="32a3167fa01a3d16e45f82df368aa8fb" category="inline-link-macro">ライセンスの設定</block>
+  <block id="70ece6d6265a7946a52e4be23f0334c8" category="admonition">Cloud Volumes ONTAPは、AWS Marketplaceでの<block ref="625e920e24dc8ffaf4ae8c2074024c6a" category="inline-link-macro-rx"></block>をサポートしています。このライセンスでは、従量課金制（PAYGO）または6ヶ月もしくは12ヶ月の固定期間で契約できます。詳細については、<block ref="f7c95bab2fcaf0f6ef351815aa7a9d1c" category="inline-link-macro-rx"></block>を参照してください。</block>
+  <block id="9035bcb91bc5363734dafd0555dc12cd" category="paragraph">NetAppは、Cloud Volumes ONTAPデータとオンプレミスデータをバックアップできる2つのAWS Marketplaceデプロイオプションを提供しています：</block>
+  <block id="e3a0aa42940e13da105dce48d1f75d1f" category="list-text"><block ref="b4fbd4fcfb9366a7fca23eaabc01d1c7" category="inline-link-macro-rx"></block>を通じてCloud Volumes ONTAPを展開する場合、サブスクリプションにそのライセンスを別途使用できます。2つのライセンスを使用するには、スタンドアロンライセンスをプロフェッショナルプランからエッセンシャルプランに変換する必要があります。</block>
+  <block id="77d4801aa37b322c28e9561c542fe147" category="inline-link-macro">NetApp Intelligent Services一覧</block>
+  <block id="1fbefc370178367e468a62fb56283091" category="list-text"><block ref="33a71e2a13168ffc03b0a673eeef17e3" category="inline-link-macro-rx"></block>を使用する場合は、そのリストからサブスクライブし、<block ref="66edb03f721d828b96c57a65a5d56212" category="inline-link-rx"></block>。このオプションでは、AWS認証情報に関連付けられるライセンスは1つのみです。</block>
 </blocks>

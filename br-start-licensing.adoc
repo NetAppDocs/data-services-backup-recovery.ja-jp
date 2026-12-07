@@ -88,7 +88,14 @@ https://docs.netapp.com/us-en/console-licenses-subscriptions/task-manage-data-se
 
 * 年間契約は、各マーケットプレイスで個別オファーとして提供されています。
 * 年間契約により、Cloud Volumes ONTAPデータとオンプレミスONTAPデータの両方をバックアップできます。
-* マーケットプレイスページから年間契約に申し込むことができます。マーケットプレイスページからサブスクリプションを設定し、そのサブスクリプションを https://docs.netapp.com/us-en/console-setup-admin/task-adding-aws-accounts.html["AWS"^]、 https://docs.netapp.com/us-en/console-setup-admin/task-adding-azure-accounts.html#subscribe["Azure"^]、またはGCPの認証情報に関連付けます。ConsoleではAWS認証情報にアクティブなサブスクリプションを1つしか割り当てることができないため、この年間契約サブスクリプションを使用してCloud Volumes ONTAPシステムの料金も支払う必要があることに注意してください。
+* マーケットプレイスページから年間契約に申し込むことができます。マーケットプレイスページからサブスクリプションを設定し、そのサブスクリプションを https://docs.netapp.com/us-en/console-setup-admin/task-adding-aws-accounts.html["AWS"^]、 https://docs.netapp.com/us-en/console-setup-admin/task-adding-azure-accounts.html#subscribe["Azure"^]、またはGCPの認証情報に関連付けます。
++
+** link:https://docs.netapp.com/us-en/storage-management-cloud-volumes-ontap/task-onboard-cvo-aws-marketplace.html["AWS Marketplace の単独掲載"]を通じてCloud Volumes ONTAPを展開する場合、そのライセンスをサブスクリプションに別途使用できます。スタンドアロンライセンスをProfessionalプランからEssentialsプランに変換する必要があります。詳細については、link:https://docs.netapp.com/us-en/storage-management-cloud-volumes-ontap/concept-licensing-charging.html#essentials-packages["Essentialsパッケージ"^]を参照してください。
++
+単独の出品を使用しない場合は、この年間契約サブスクリプションを使用してCloud Volumes ONTAPシステムの料金も支払う必要があります。単独の出品を使用しない場合、ConsoleでAWS認証情報に割り当てることができるアクティブなサブスクリプションは1つだけです。
+
+
+
 * 「CVO Professional」プランを購入すると、ライセンスされたCloud Volumes ONTAPシステムの無制限のバックアップが含まれ、それらのバックアップはライセンス容量にはカウントされません。このプランでは、オンプレミスのONTAPデータ、またはFreemiumやEssentialsパッケージでライセンスされたCloud Volumes ONTAPシステムのバックアップはサポートされていません。ProfessionalパッケージでライセンスされたCloud Volumes ONTAPシステムのみがサポートされます。
 +
 このライセンスオプションの詳細については、 https://docs.netapp.com/us-en/storage-management-cloud-volumes-ontap/concept-licensing.html["Cloud Volumes ONTAPライセンスのトピック"^]を参照してください。

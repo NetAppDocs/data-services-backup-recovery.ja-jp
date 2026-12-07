@@ -48,7 +48,11 @@ NOTE: バックアップまたは復元データの転送にプライベートVP
 
 NetApp Backup and Recovery PAYGO ライセンスの場合、 Cloud Volumes ONTAPとNetApp Backup and Recoveryの導入を可能にするコンソールサブスクリプションが AWS Marketplace で利用できます。必要がある https://aws.amazon.com/marketplace/pp/prodview-oorxakq6lq7m4?sr=0-8&ref_=beagle&applicationId=AWSMPContessa["このNetApp Consoleサブスクリプションを購読する"^]NetApp Backup and Recoveryを有効にする前に。  NetApp Backup and Recoveryの課金は、このサブスクリプションを通じて行われます。
 
-Cloud Volumes ONTAPデータとオンプレミスONTAPデータの両方をバックアップできる年間契約の場合は、 https://aws.amazon.com/marketplace/pp/prodview-q7dg6zwszplri["AWSマーケットプレイスページ"^]その後 https://docs.netapp.com/us-en/console-setup-admin/task-adding-aws-accounts.html["サブスクリプションをAWS認証情報に関連付ける"^]。
+NetAppは、Cloud Volumes ONTAPデータとオンプレミスデータをバックアップできる2つのAWS Marketplaceデプロイオプションを提供しています：
+
+* link:https://docs.netapp.com/us-en/storage-management-cloud-volumes-ontap/task-onboard-cvo-aws-marketplace.html["AWS Marketplace の単独掲載"]を通じてCloud Volumes ONTAPを展開する場合、サブスクリプションにそのライセンスを別途使用できます。2つのライセンスを使用するには、スタンドアロンライセンスをプロフェッショナルプランからエッセンシャルプランに変換する必要があります。
+* link:https://aws.amazon.com/marketplace/pp/prodview-q7dg6zwszplri["NetApp Intelligent Services一覧"^]を使用する場合は、そのリストからサブスクライブし、 https://docs.netapp.com/us-en/console-setup-admin/task-adding-aws-accounts.html["サブスクリプションをAWS認証情報に関連付ける"^]。このオプションでは、AWS認証情報に関連付けられるライセンスは1つのみです。
+
 
 Cloud Volumes ONTAPとNetApp Backup and Recoveryをバンドルできる年間契約の場合、Cloud Volumes ONTAPシステムの作成時に年間契約を設定する必要があります。このオプションでは、オンプレミスデータのバックアップはできません。
 
