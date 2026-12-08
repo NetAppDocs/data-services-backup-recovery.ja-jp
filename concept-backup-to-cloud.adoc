@@ -2,7 +2,7 @@
 sidebar: sidebar 
 permalink: concept-backup-to-cloud.html 
 keywords: backing up, restoring, back up, backup, restore, cloud volumes ontap, aws, azure, s3, blob, google cloud, storagegrid, back up volumes, cloud backup, restore volumes, cost, on-premises ontap, onprem, applications, virtual machines, backup and recovery 
-summary: NetApp Backup and Recoveryで、ボリューム、データベース、仮想マシン、KubernetesアプリケーションなどのONTAPワークロードを保護する方法や、サポートされるターゲット、ライセンス、コストについて説明します。 
+summary: サポートされるターゲット、ライセンス、コストなど、NetApp Backup and RecoveryがONTAPボリューム、データベース、仮想マシン、およびKubernetesアプリケーションを保護する方法について説明します。 
 ---
 = NetApp Backup and Recoveryについて学ぶ
 :hardbreaks:
@@ -25,7 +25,7 @@ NetApp Backup and Recoveryは、ローカルスナップショット、レプリ
 [[what-you-can-do-with-netapp-backup-and-recovery]]
 == NetApp Backup and Recoveryでできること
 
-NetApp Backup and Recoveryを使用して、次の目標を達成します。
+NetApp Backup and Recoveryを使用して、これらのワークロードを保護およびリカバリします：
 
 * * ONTAPボリューム ワークロード*:
 +
@@ -185,7 +185,7 @@ link:br-start-licensing.html["ライセンスの設定方法を学ぶ"]。
 == サポートされているワークロード、システム、バックアップターゲット
 
 .サポートされているワークロード
-NetApp Backup and Recovery は、次の種類のワークロードを保護します。
+NetApp Backup and Recoveryは、以下の種類のワークロードを保護します：
 
 * ONTAPボリューム
 * VMFS または NFS 上の物理ディスクおよび VMware 仮想マシン ディスク (VMDK) に保存されたMicrosoft SQL Serverインスタンスとデータベース
@@ -258,8 +258,8 @@ CAUTION: クラウド プロバイダ環境から直接クラウドバックア�
 [[terms-for-netapp-backup-and-recovery]]
 == NetApp Backup and Recovery の用語
 
-保護に関連するいくつかの用語を理解しておくと役立つかもしれません。
+これらの用語を理解することで、ワークロードを保護することができます。
 
 * *保護*: NetApp Backup and Recoveryにおける保護とは、保護ポリシーを使用して、スナップショットと不変のバックアップが別のセキュリティ ドメインに定期的に実行されるようにすることを意味します。
-* *ワークロード*: NetApp Backup and Recoveryのワークロードには、 ONTAPボリューム、Microsoft SQL Server インスタンスとデータベース、VMware VM とデータストア、Kubernetes クラスターとアプリケーションが含まれます。
+* *ワークロード*：NetApp Backup and Recoveryのワークロードには、ONTAPボリューム、Microsoft SQL Serverインスタンスとデータベース、VMware VMとデータストア、またはKubernetesクラスタとアプリケーションを含めることができます。
 

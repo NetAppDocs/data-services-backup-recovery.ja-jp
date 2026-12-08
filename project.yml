@@ -136,6 +136,8 @@ sidebar:
         url: "/br-use-vmware-protect-overview.html"
       - title: VMware ワークロードを発見
         url: "/br-use-vmware-discovery.html"
+      - title: SnapCenter VMware用プラグインから移行する
+        url: "/br-use-vmware-migrate-scv.html"
       - title: VMware保護グループを管理する
         url: "/br-use-vmware-protection-groups.html"
       - title: VMwareバックアップポリシーの管理

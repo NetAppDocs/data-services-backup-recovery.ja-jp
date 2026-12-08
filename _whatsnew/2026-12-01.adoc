@@ -30,7 +30,7 @@ NetApp Consoleのローカル展開の詳細については、 https://docs.neta
 
 今回のリリースでは、NetApp Backup and RecoveryでKubernetesワークロード向けに以下の機能強化が導入されました：
 
-* *エアギャップされたリソースのGAサポート*：NetApp Backup and RecoveryをNetApp Consoleのローカル環境で実行している場合、エアギャップされたKubernetesリソースを検出、保護、復元できます。この機能はプレビュー版ではなくなり、今回のリリースで一般提供が開始されました。
+* *エアギャップされたリソースのGAサポート*：NetApp ConsoleローカルデプロイメントでNetApp Backup and Recoveryを実行している場合、エアギャップされたKubernetesリソースを検出、保護、復元できます。この機能はプレビュー版ではなくなり、今回のリリースで一般提供が開始されました。
 
 
 Kubernetesワークロードの保護の詳細については、 https://docs.netapp.com/us-en/data-services-backup-recovery/br-use-kubernetes-protect-overview.html["NetApp Backup and Recoveryを使用したKubernetesワークロードの保護について説明します"^]を参照してください。
